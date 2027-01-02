@@ -2,27 +2,25 @@
 RELIABILITY: WHERE OUR NUMBERS DISAGREE WITH YAHOO
 ==============================================================================
 466 rows cross-checked against Yahoo's independently reported figures.
-17 disagree on market cap by more than 12%, 9 on revenue by more than 15%.
+15 disagree on market cap by more than 12%, 9 on revenue by more than 15%.
 A market-cap gap points at the share count; a revenue gap at the concept merge.
 
 MARKET CAP (ours = SEC shares x Yahoo price, vs Yahoo's own):
-  IBKR      -72%   ours $36.4B
-  VMRK      -50%   ours $25.8B
-  KMB       -45%   ours $33.3B
-  SWKS      -35%   ours $11.7B
-  BX        -34%   ours $90.7B
-  CVNA      -32%   ours $57.7B
-  FOXA      -24%   ours $31.7B
-  CHTR      -23%   ours $24.6B
-  ECHO      +22%   ours $35.0B
-  SMCI      +16%   ours $19.5B
-  LITE      +15%   ours $63.1B
-  C         +14%   ours $207.3B
-  GDDY      +14%   ours $13.8B
-  ALB       +13%   ours $10.9B
-  SPG       -13%   ours $72.0B
-  LYV       +13%   ours $49.5B
-  BE        +12%   ours $68.2B
+  IBKR      -73%   ours $35.2B
+  VMRK      -50%   ours $25.4B
+  KMB       -46%   ours $33.1B
+  SWKS      -36%   ours $11.6B
+  BX        -35%   ours $89.1B
+  CVNA      -33%   ours $57.3B
+  FOXA      -25%   ours $31.5B
+  CHTR      -23%   ours $24.4B
+  ECHO      +21%   ours $34.8B
+  ALB       +16%   ours $11.1B
+  GDDY      +15%   ours $13.9B
+  SPG       -14%   ours $70.8B
+  SMCI      +14%   ours $19.2B
+  C         +13%   ours $205.5B
+  LITE      +12%   ours $61.6B
 
 REVENUE (ours = trailing twelve from filings, vs Yahoo's):
   MAR      +262%
@@ -41,15 +39,15 @@ CONSTITUENTS THAT NEVER REACHED THE SCREEN
 
 APA     not yet filing          reports no revenue period of any kind -- typically a when-issued or spin-off ticker the index list added before the entity began filing with the SEC
 APO     no summary row          summarize() returned nothing -- usually fewer than 60 usable months in the window
-ARES    share count stale       the newest consolidated share count is 731 days old (2024-12-31); a current one is only filed per share class, which companyfacts omits
+ARES    share count stale       the newest consolidated share count is 732 days old (2024-12-31); a current one is only filed per share class, which companyfacts omits
 BG      no summary row          summarize() returned nothing -- usually fewer than 60 usable months in the window
 BKR     no summary row          summarize() returned nothing -- usually fewer than 60 usable months in the window
 BLK     no summary row          summarize() returned nothing -- usually fewer than 60 usable months in the window
-BRK-B   share count stale       the newest consolidated share count is 4111 days old (2015-09-30); a current one is only filed per share class, which companyfacts omits
+BRK-B   share count stale       the newest consolidated share count is 4112 days old (2015-09-30); a current one is only filed per share class, which companyfacts omits
 CEG     no summary row          summarize() returned nothing -- usually fewer than 60 usable months in the window
 COIN    no summary row          summarize() returned nothing -- usually fewer than 60 usable months in the window
 CRH     no summary row          summarize() returned nothing -- usually fewer than 60 usable months in the window
-ERIE    share count stale       the newest consolidated share count is 2011 days old (2021-06-30); a current one is only filed per share class, which companyfacts omits
+ERIE    share count stale       the newest consolidated share count is 2012 days old (2021-06-30); a current one is only filed per share class, which companyfacts omits
 FDXF    no revenue series       9 period(s) and 2 quarter(s) survived collection from 1 revenue concept(s), not enough to form a trailing twelve
 FERG    no summary row          summarize() returned nothing -- usually fewer than 60 usable months in the window
 GEHC    no summary row          summarize() returned nothing -- usually fewer than 60 usable months in the window
@@ -69,7 +67,7 @@ SW      no summary row          summarize() returned nothing -- usually fewer th
 SYF     not yet filing          reports no revenue period of any kind -- typically a when-issued or spin-off ticker the index list added before the entity began filing with the SEC
 SYY     not yet filing          reports no revenue period of any kind -- typically a when-issued or spin-off ticker the index list added before the entity began filing with the SEC
 TKO     no summary row          summarize() returned nothing -- usually fewer than 60 usable months in the window
-V       share count stale       the newest consolidated share count is 6176 days old (2010-02-03); a current one is only filed per share class, which companyfacts omits
+V       share count stale       the newest consolidated share count is 6177 days old (2010-02-03); a current one is only filed per share class, which companyfacts omits
 VLTO    no summary row          summarize() returned nothing -- usually fewer than 60 usable months in the window
 VYLR    not yet filing          reports no revenue period of any kind -- typically a when-issued or spin-off ticker the index list added before the entity began filing with the SEC
 XOM     no revenue series       8 period(s) and 4 quarter(s) survived collection from 1 revenue concept(s), not enough to form a trailing twelve
@@ -80,7 +78,7 @@ AMD
 FLAGGED FOR:
   - the share count moved +33% within six months, ending 2022-07-05, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 17.29 | 5y med 9.09 | 10y med 8.19 | Z 1.4776319912481324 | years 10.0
+P/S now 17.05 | 5y med 9.09 | 10y med 8.19 | Z 1.45300781396773 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -200,7 +198,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    147.41  shares      1,629M  cap $    240.1B  rev $   22.11B  P/S    10.86
   2024-12-31  price    120.79  shares      1,637M  cap $    197.7B  rev $   24.30B  P/S     8.14
   2025-12-31  price    214.16  shares      1,636M  cap $    350.4B  rev $   32.03B  P/S    10.94
-  2026-12-31  price    473.05  shares      1,661M  cap $    785.7B  rev $   45.44B  P/S    17.29
+  2026-12-31  price    466.37  shares      1,661M  cap $    774.6B  rev $   45.44B  P/S    17.05
 
 ==============================================================================
 ABNB
@@ -210,7 +208,7 @@ FLAGGED FOR:
   - 15 of the months in the window are valued on a revenue figure that was already up to 729 days old, and there is not enough history left to measure without them, so the median rests on them
   - the share count moved +140% within six months, ending 2021-09-30, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 7.83 | 5y med 8.38 | 10y med 9.22 | Z -0.6292056142206951 | years 6.1
+P/S now 7.67 | 5y med 8.38 | 10y med 9.22 | Z -0.6818076973697041 | years 6.1
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -310,7 +308,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    136.14  shares        665M  cap $     90.5B  rev $    9.60B  P/S     9.43
   2024-12-31  price    131.41  shares        645M  cap $     84.8B  rev $   10.84B  P/S     7.82
   2025-12-31  price    135.72  shares        623M  cap $     84.6B  rev $   11.94B  P/S     7.08
-  2026-12-31  price    181.71  shares        600M  cap $    109.0B  rev $   13.93B  P/S     7.83
+  2026-12-31  price    178.10  shares        600M  cap $    106.9B  rev $   13.93B  P/S     7.67
 
 ==============================================================================
 ALB
@@ -319,7 +317,7 @@ ALB
 FLAGGED FOR:
   - the share count moved +42% within six months, ending 2015-06-30, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 1.76 | 5y med 2.42 | 10y med 3.13 | Z -1.0901445291824987 | years 10.0
+P/S now 1.80 | 5y med 2.42 | 10y med 3.13 | Z -1.053472530187705 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -432,16 +430,16 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    144.48  shares        118M  cap $     17.0B  rev $    9.88B  P/S     1.72
   2024-12-31  price     86.08  shares        118M  cap $     10.1B  rev $    6.50B  P/S     1.56
   2025-12-31  price    141.44  shares        118M  cap $     16.6B  rev $    4.95B  P/S     3.36
-  2026-12-31  price     79.56  shares        136M  cap $     10.9B  rev $    6.15B  P/S     1.76
+  2026-12-31  price     81.12  shares        136M  cap $     11.1B  rev $    6.15B  P/S     1.80
 
 ==============================================================================
 LNT
 ==============================================================================
 
 FLAGGED FOR:
-  - newest revenue figure was filed 245 days ago, so the denominator is stale
+  - newest revenue figure was filed 246 days ago, so the denominator is stale
 
-P/S now 4.11 | 5y med 3.84 | 10y med 3.48 | Z 1.129890086433496 | years 9.8
+P/S now 4.08 | 5y med 3.84 | 10y med 3.48 | Z 1.076265159310387 | years 9.8
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -560,7 +558,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     51.30  shares        254M  cap $     13.0B  rev $    4.12B  P/S     3.16
   2024-12-31  price     59.14  shares        257M  cap $     15.2B  rev $    3.97B  P/S     3.83
   2025-12-31  price     65.01  shares        258M  cap $     16.8B  rev $    4.28B  P/S     3.92
-  2026-12-31  price     70.23  shares        259M  cap $     18.2B  rev $    4.42B  P/S     4.11
+  2026-12-31  price     69.65  shares        259M  cap $     18.0B  rev $    4.42B  P/S     4.08
 
 ==============================================================================
 AMCR
@@ -569,7 +567,7 @@ AMCR
 FLAGGED FOR:
   - the share count moved +1129% within six months, ending 2024-12-31, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 0.79 | 5y med 0.11 | 10y med 0.12 | Z 1.3216695768422881 | years 9.3
+P/S now 0.78 | 5y med 0.11 | 10y med 0.12 | Z 1.3060399882078417 | years 9.3
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -676,16 +674,16 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     48.20  shares         24M  cap $      1.1B  rev $   14.43B  P/S     0.08
   2024-12-31  price     47.05  shares        290M  cap $     13.6B  rev $   13.55B  P/S     1.01
   2025-12-31  price     41.70  shares        464M  cap $     19.3B  rev $   17.40B  P/S     1.11
-  2026-12-31  price     40.72  shares        465M  cap $     18.9B  rev $   23.89B  P/S     0.79
+  2026-12-31  price     40.10  shares        465M  cap $     18.6B  rev $   23.89B  P/S     0.78
 
 ==============================================================================
 AEP
 ==============================================================================
 
 FLAGGED FOR:
-  - newest revenue figure was filed 241 days ago, so the denominator is stale
+  - newest revenue figure was filed 242 days ago, so the denominator is stale
 
-P/S now 3.08 | 5y med 2.67 | 10y med 2.62 | Z 1.3530277471510272 | years 9.8
+P/S now 3.05 | 5y med 2.67 | 10y med 2.62 | Z 1.2876806162529508 | years 9.8
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -806,7 +804,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     81.22  shares        521M  cap $     42.4B  rev $   19.04B  P/S     2.22
   2024-12-31  price     92.23  shares        531M  cap $     49.0B  rev $   20.26B  P/S     2.42
   2025-12-31  price    115.31  shares        537M  cap $     62.0B  rev $   21.41B  P/S     2.90
-  2026-12-31  price    124.86  shares        547M  cap $     68.3B  rev $   22.21B  P/S     3.08
+  2026-12-31  price    123.77  shares        547M  cap $     67.7B  rev $   22.21B  P/S     3.05
 
 ==============================================================================
 ADI
@@ -815,7 +813,7 @@ ADI
 FLAGGED FOR:
   - the share count moved +42% within six months, ending 2022-02-07, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 11.43 | 5y med 10.64 | 10y med 7.90 | Z 1.0456528793737343 | years 10.0
+P/S now 11.30 | 5y med 10.64 | 10y med 7.90 | Z 1.0038143416330072 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -935,7 +933,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    198.56  shares        506M  cap $    100.5B  rev $   12.31B  P/S     8.16
   2024-12-31  price    212.46  shares        499M  cap $    106.0B  rev $    9.43B  P/S    11.24
   2025-12-31  price    271.20  shares        497M  cap $    134.7B  rev $   11.02B  P/S    12.22
-  2026-12-31  price    354.56  shares        489M  cap $    173.5B  rev $   15.18B  P/S    11.43
+  2026-12-31  price    350.52  shares        489M  cap $    171.5B  rev $   15.18B  P/S    11.30
 
 ==============================================================================
 APP
@@ -945,7 +943,7 @@ FLAGGED FOR:
   - 11 of the months in the window are valued on a revenue figure that was already up to 743 days old, and there is not enough history left to measure without them, so the median rests on them
   - the share count moved +73% within six months, ending 2021-09-30, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 21.92 | 5y med 14.02 | 10y med 15.79 | Z 0.5006369546749315 | years 5.7
+P/S now 21.83 | 5y med 14.02 | 10y med 15.81 | Z 0.49681433214725546 | years 5.7
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -1048,7 +1046,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     39.85  shares        368M  cap $     14.7B  rev $    3.03B  P/S     4.84
   2024-12-31  price    323.83  shares        348M  cap $    112.6B  rev $    2.12B  P/S    53.22
   2025-12-31  price    673.82  shares        342M  cap $    230.4B  rev $    4.82B  P/S    47.78
-  2026-12-31  price    495.14  shares        337M  cap $    166.8B  rev $    7.61B  P/S    21.92
+  2026-12-31  price    493.24  shares        337M  cap $    166.1B  rev $    7.61B  P/S    21.83
 
 ==============================================================================
 BLK
@@ -1146,7 +1144,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    811.80  shares        151M  cap $    122.5B  rev $   17.87B  P/S     6.85
   2024-12-31  price   1025.11  shares        152M  cap $    155.4B  rev $   17.86B  P/S     8.70
   2025-12-31  price   1070.34  shares        161M  cap $    172.2B  rev $   22.89B  P/S     7.52
-  2026-12-31  price   1121.94  shares        165M  cap $    184.8B  rev $   28.54B  P/S     6.47
+  2026-12-31  price   1104.59  shares        165M  cap $    181.9B  rev $   28.54B  P/S     6.37
 
 ==============================================================================
 BX
@@ -1156,7 +1154,7 @@ FLAGGED FOR:
   - share count jumps +86% in one day on 2015-12-31 with no split or corporate action to explain it
   - the share count moved +88% within six months, ending 2016-03-31, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 5.64 | 5y med 8.39 | 10y med 7.01 | Z -0.6497766263128124 | years 10.0
+P/S now 5.54 | 5y med 8.39 | 10y med 7.00 | Z -0.6948380018775688 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -1265,7 +1263,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    130.92  shares        758M  cap $     99.2B  rev $    8.44B  P/S    11.76
   2024-12-31  price    172.42  shares        767M  cap $    132.2B  rev $   11.43B  P/S    11.56
   2025-12-31  price    154.14  shares        780M  cap $    120.3B  rev $   13.17B  P/S     9.13
-  2026-12-31  price    113.42  shares        800M  cap $     90.7B  rev $   16.08B  P/S     5.64
+  2026-12-31  price    111.44  shares        800M  cap $     89.1B  rev $   16.08B  P/S     5.54
 
 ==============================================================================
 BE
@@ -1274,7 +1272,7 @@ BE
 FLAGGED FOR:
   - the share count is 38% higher than a year ago, on 2018-10-01 -- the multiples before that point are built on a different share base, so the median is not a like-for-like comparison with today
 
-P/S now 17.90 | 5y med 3.71 | 10y med 3.51 | Z 1.5454376566749612 | years 7.8
+P/S now 17.49 | 5y med 3.71 | 10y med 3.51 | Z 1.521548224890645 | years 7.8
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -1390,16 +1388,16 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     14.80  shares        211M  cap $      3.1B  rev $    1.37B  P/S     2.27
   2024-12-31  price     22.21  shares        227M  cap $      5.0B  rev $    1.22B  P/S     4.15
   2025-12-31  price     86.89  shares        240M  cap $     20.9B  rev $    1.80B  P/S    11.63
-  2026-12-31  price    210.36  shares        324M  cap $     68.2B  rev $    3.81B  P/S    17.90
+  2026-12-31  price    205.54  shares        324M  cap $     66.7B  rev $    3.81B  P/S    17.49
 
 ==============================================================================
 BNY
 ==============================================================================
 
 FLAGGED FOR:
-  - newest revenue figure was filed 309 days ago, so the denominator is stale
+  - newest revenue figure was filed 310 days ago, so the denominator is stale
 
-P/S now 4.84 | 5y med 2.57 | 10y med 2.73 | Z 1.966246293480064 | years 9.6
+P/S now 4.79 | 5y med 2.57 | 10y med 2.73 | Z 1.9245461875551908 | years 9.6
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -1517,7 +1515,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     52.05  shares        793M  cap $     41.3B  rev $   16.53B  P/S     2.50
   2024-12-31  price     76.83  shares        748M  cap $     57.5B  rev $   17.70B  P/S     3.25
   2025-12-31  price    116.09  shares        717M  cap $     83.2B  rev $   18.62B  P/S     4.47
-  2026-12-31  price    140.26  shares        693M  cap $     97.2B  rev $   20.08B  P/S     4.84
+  2026-12-31  price    138.68  shares        693M  cap $     96.1B  rev $   20.08B  P/S     4.79
 
 ==============================================================================
 BMY
@@ -1526,7 +1524,7 @@ BMY
 FLAGGED FOR:
   - the share count moved +38% within six months, ending 2020-06-30, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 2.30 | 5y med 2.51 | 10y med 3.31 | Z -1.175127095277872 | years 10.0
+P/S now 2.27 | 5y med 2.51 | 10y med 3.31 | Z -1.2208576780538327 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -1646,7 +1644,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     51.31  shares      2,093M  cap $    107.4B  rev $   44.94B  P/S     2.39
   2024-12-31  price     56.56  shares      2,027M  cap $    114.6B  rev $   47.44B  P/S     2.42
   2025-12-31  price     53.94  shares      2,039M  cap $    110.0B  rev $   48.03B  P/S     2.29
-  2026-12-31  price     56.04  shares      2,053M  cap $    115.1B  rev $   50.03B  P/S     2.30
+  2026-12-31  price     55.30  shares      2,053M  cap $    113.5B  rev $   50.03B  P/S     2.27
 
 ==============================================================================
 BG
@@ -1749,7 +1747,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    100.95  shares        152M  cap $     15.3B  rev $   59.15B  P/S     0.26
   2024-12-31  price     77.76  shares        142M  cap $     11.1B  rev $   54.50B  P/S     0.20
   2025-12-31  price     89.08  shares        166M  cap $     14.8B  rev $   60.11B  P/S     0.25
-  2026-12-31  price     87.88  shares        195M  cap $     17.1B  rev $   93.47B  P/S     0.18
+  2026-12-31  price     91.16  shares        195M  cap $     17.8B  rev $   93.47B  P/S     0.19
 
 ==============================================================================
 COF
@@ -1758,7 +1756,7 @@ COF
 FLAGGED FOR:
   - the share count moved +67% within six months, ending 2025-09-30, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 1.64 | 5y med 1.62 | 10y med 1.62 | Z -0.013378873095562386 | years 10.0
+P/S now 1.63 | 5y med 1.62 | 10y med 1.62 | Z -0.02430624778674078 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -1875,7 +1873,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    131.12  shares        384M  cap $     50.3B  rev $   36.32B  P/S     1.38
   2024-12-31  price    178.32  shares        384M  cap $     68.4B  rev $   38.43B  P/S     1.78
   2025-12-31  price    242.36  shares        541M  cap $    131.2B  rev $   48.04B  P/S     2.73
-  2026-12-31  price    166.79  shares        618M  cap $    103.1B  rev $   63.01B  P/S     1.64
+  2026-12-31  price    166.28  shares        618M  cap $    102.8B  rev $   63.01B  P/S     1.63
 
 ==============================================================================
 CCL
@@ -1885,7 +1883,7 @@ FLAGGED FOR:
   - trailing revenue falls 85% around 2021-02-28, 87x this company's usual move between filings, at the exact point the source concept changes from reported-annual to RevenueFromContractWithCustomerExcludingAssessedTax
   - the share count moved +52% within six months, ending 2021-03-01, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 1.51 | 5y med 1.28 | 10y med 1.53 | Z -0.3121419947502744 | years 9.5
+P/S now 1.45 | 5y med 1.28 | 10y med 1.53 | Z -0.3441001459150034 | years 9.5
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -2000,7 +1998,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     18.54  shares      1,262M  cap $     23.4B  rev $   20.04B  P/S     1.17
   2024-12-31  price     24.92  shares      1,398M  cap $     34.8B  rev $   24.48B  P/S     1.42
   2025-12-31  price     30.54  shares      1,402M  cap $     42.8B  rev $   26.23B  P/S     1.63
-  2026-12-31  price     30.23  shares      1,382M  cap $     41.8B  rev $   27.59B  P/S     1.51
+  2026-12-31  price     29.02  shares      1,382M  cap $     40.1B  rev $   27.59B  P/S     1.45
 
 ==============================================================================
 CVNA
@@ -2009,7 +2007,7 @@ CVNA
 FLAGGED FOR:
   - the share count moved +453% within six months, ending 2025-09-30, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 2.10 | 5y med 0.40 | 10y med 0.44 | Z 1.2466175757797147 | years 7.0
+P/S now 2.09 | 5y med 0.40 | 10y med 0.44 | Z 1.2404990277669203 | years 7.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -2117,7 +2115,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     10.59  shares        106M  cap $      1.1B  rev $   11.18B  P/S     0.10
   2024-12-31  price     40.67  shares        132M  cap $      5.4B  rev $   12.55B  P/S     0.43
   2025-12-31  price     84.40  shares        731M  cap $     61.7B  rev $   18.27B  P/S     3.38
-  2026-12-31  price     78.02  shares        740M  cap $     57.7B  rev $   27.45B  P/S     2.10
+  2026-12-31  price     77.39  shares        740M  cap $     57.3B  rev $   27.45B  P/S     2.09
 
 ==============================================================================
 CBOE
@@ -2126,7 +2124,7 @@ CBOE
 FLAGGED FOR:
   - the share count moved +38% within six months, ending 2017-10-02, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 7.60 | 5y med 5.19 | 10y med 4.86 | Z 1.421832997763422 | years 10.0
+P/S now 7.65 | 5y med 5.19 | 10y med 4.86 | Z 1.4434096411151407 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -2244,7 +2242,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    178.56  shares        106M  cap $     19.0B  rev $    3.81B  P/S     4.98
   2024-12-31  price    195.40  shares        106M  cap $     20.6B  rev $    3.96B  P/S     5.21
   2025-12-31  price    251.00  shares        105M  cap $     26.4B  rev $    4.62B  P/S     5.71
-  2026-12-31  price    382.36  shares        105M  cap $     40.1B  rev $    5.28B  P/S     7.60
+  2026-12-31  price    384.87  shares        105M  cap $     40.4B  rev $    5.28B  P/S     7.65
 
 ==============================================================================
 CNC
@@ -2253,7 +2251,7 @@ CNC
 FLAGGED FOR:
   - the share count moved +42% within six months, ending 2016-09-30, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 0.18 | 5y med 0.27 | 10y med 0.34 | Z -1.2551725095308068 | years 10.0
+P/S now 0.18 | 5y med 0.27 | 10y med 0.34 | Z -1.2498760825029913 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -2371,16 +2369,16 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     74.21  shares        548M  cap $     40.7B  rev $  138.31B  P/S     0.29
   2024-12-31  price     60.58  shares        524M  cap $     31.7B  rev $  144.55B  P/S     0.22
   2025-12-31  price     41.15  shares        493M  cap $     20.3B  rev $  166.15B  P/S     0.12
-  2026-12-31  price     64.22  shares        498M  cap $     32.0B  rev $  178.86B  P/S     0.18
+  2026-12-31  price     64.34  shares        498M  cap $     32.0B  rev $  178.86B  P/S     0.18
 
 ==============================================================================
 CNP
 ==============================================================================
 
 FLAGGED FOR:
-  - newest revenue figure was filed 253 days ago, so the denominator is stale
+  - newest revenue figure was filed 254 days ago, so the denominator is stale
 
-P/S now 2.82 | 5y med 2.27 | 10y med 2.08 | Z 1.4062127306893228 | years 9.6
+P/S now 2.79 | 5y med 2.27 | 10y med 2.08 | Z 1.357795843985129 | years 9.6
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -2497,7 +2495,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     28.57  shares        633M  cap $     18.1B  rev $    9.17B  P/S     1.97
   2024-12-31  price     31.73  shares        644M  cap $     20.4B  rev $    8.46B  P/S     2.41
   2025-12-31  price     38.34  shares        656M  cap $     25.1B  rev $    9.10B  P/S     2.76
-  2026-12-31  price     39.98  shares        659M  cap $     26.4B  rev $    9.36B  P/S     2.82
+  2026-12-31  price     39.57  shares        659M  cap $     26.1B  rev $    9.36B  P/S     2.79
 
 ==============================================================================
 SCHW
@@ -2506,7 +2504,7 @@ SCHW
 FLAGGED FOR:
   - the share count moved +47% within six months, ending 2021-06-30, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 6.01 | 5y med 7.15 | 10y med 7.15 | Z -0.5511121521826237 | years 10.0
+P/S now 5.94 | 5y med 7.15 | 10y med 7.15 | Z -0.6080184491420522 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -2622,7 +2620,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     68.80  shares      1,832M  cap $    126.0B  rev $   19.88B  P/S     6.34
   2024-12-31  price     74.01  shares      1,834M  cap $    135.7B  rev $   18.74B  P/S     7.24
   2025-12-31  price     99.91  shares      1,809M  cap $    180.7B  rev $   22.91B  P/S     7.89
-  2026-12-31  price     93.47  shares      1,741M  cap $    162.7B  rev $   27.06B  P/S     6.01
+  2026-12-31  price     92.25  shares      1,741M  cap $    160.6B  rev $   27.06B  P/S     5.94
 
 ==============================================================================
 CHTR
@@ -2631,7 +2629,7 @@ CHTR
 FLAGGED FOR:
   - the share count moved +171% within six months, ending 2016-10-07, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 0.44 | 5y med 0.95 | 10y med 1.68 | Z -1.813042121350852 | years 10.0
+P/S now 0.44 | 5y med 0.95 | 10y med 1.68 | Z -1.8247808366121898 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -2739,7 +2737,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    388.68  shares        152M  cap $     59.3B  rev $   54.57B  P/S     1.09
   2024-12-31  price    342.77  shares        145M  cap $     49.8B  rev $   54.87B  P/S     0.91
   2025-12-31  price    208.75  shares        138M  cap $     28.8B  rev $   55.10B  P/S     0.52
-  2026-12-31  price    179.20  shares        138M  cap $     24.6B  rev $   55.65B  P/S     0.44
+  2026-12-31  price    177.66  shares        138M  cap $     24.4B  rev $   55.65B  P/S     0.44
 
 ==============================================================================
 LNG
@@ -2748,7 +2746,7 @@ LNG
 FLAGGED FOR:
   - trailing revenue jumps 89% around 2017-03-31, 12x this company's usual move between filings, at the exact point the source concept changes from Revenues to mixed
 
-P/S now 2.80 | 5y med 2.28 | 10y med 2.18 | Z 0.5563541519160823 | years 10.0
+P/S now 2.75 | 5y med 2.28 | 10y med 2.18 | Z 0.5148440729934691 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -2868,7 +2866,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    170.71  shares        244M  cap $     41.6B  rev $   24.05B  P/S     1.73
   2024-12-31  price    214.87  shares        229M  cap $     49.2B  rev $   15.55B  P/S     3.16
   2025-12-31  price    194.39  shares        220M  cap $     42.8B  rev $   18.56B  P/S     2.31
-  2026-12-31  price    317.86  shares        209M  cap $     66.5B  rev $   23.74B  P/S     2.80
+  2026-12-31  price    311.78  shares        209M  cap $     65.2B  rev $   23.74B  P/S     2.75
 
 ==============================================================================
 CB
@@ -2877,7 +2875,7 @@ CB
 FLAGGED FOR:
   - the share count moved +43% within six months, ending 2016-09-30, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 2.31 | 5y med 2.09 | 10y med 2.06 | Z 1.4123583221468246 | years 10.0
+P/S now 2.30 | 5y med 2.09 | 10y med 2.06 | Z 1.3974492800626688 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -2994,7 +2992,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    226.00  shares        415M  cap $     93.9B  rev $   48.19B  P/S     1.95
   2024-12-31  price    276.30  shares        408M  cap $    112.9B  rev $   54.57B  P/S     2.07
   2025-12-31  price    312.12  shares        402M  cap $    125.3B  rev $   58.51B  P/S     2.14
-  2026-12-31  price    364.23  shares        392M  cap $    142.7B  rev $   61.85B  P/S     2.31
+  2026-12-31  price    363.74  shares        392M  cap $    142.5B  rev $   61.85B  P/S     2.30
 
 ==============================================================================
 CIEN
@@ -3003,7 +3001,7 @@ CIEN
 FLAGGED FOR:
   - the share count moved +41% within six months, ending 2016-08-01, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 5.90 | 5y med 2.30 | 10y med 1.94 | Z 1.6289853219345845 | years 10.0
+P/S now 5.75 | 5y med 2.30 | 10y med 1.94 | Z 1.582047015452497 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -3121,7 +3119,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     45.01  shares        149M  cap $      6.7B  rev $    4.39B  P/S     1.53
   2024-12-31  price     84.81  shares        146M  cap $     12.4B  rev $    4.01B  P/S     3.08
   2025-12-31  price    233.87  shares        145M  cap $     34.0B  rev $    4.77B  P/S     7.12
-  2026-12-31  price    261.11  shares        146M  cap $     38.1B  rev $    6.47B  P/S     5.90
+  2026-12-31  price    254.40  shares        146M  cap $     37.2B  rev $    6.47B  P/S     5.75
 
 ==============================================================================
 CI
@@ -3130,7 +3128,7 @@ CI
 FLAGGED FOR:
   - the share count moved +56% within six months, ending 2019-04-01, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 0.24 | 5y med 0.44 | 10y med 0.46 | Z -1.8061252960575414 | years 9.8
+P/S now 0.24 | 5y med 0.44 | 10y med 0.46 | Z -1.8055633028591918 | years 9.8
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -3244,16 +3242,16 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    299.45  shares        298M  cap $     89.1B  rev $  189.90B  P/S     0.47
   2024-12-31  price    276.14  shares        283M  cap $     78.2B  rev $  232.59B  P/S     0.34
   2025-12-31  price    275.23  shares        269M  cap $     73.9B  rev $  268.08B  P/S     0.28
-  2026-12-31  price    264.25  shares        264M  cap $     69.7B  rev $  286.32B  P/S     0.24
+  2026-12-31  price    264.13  shares        264M  cap $     69.7B  rev $  286.32B  P/S     0.24
 
 ==============================================================================
 C
 ==============================================================================
 
 FLAGGED FOR:
-  - newest revenue figure was filed 315 days ago, so the denominator is stale
+  - newest revenue figure was filed 316 days ago, so the denominator is stale
 
-P/S now 2.43 | 5y med 1.54 | 10y med 1.98 | Z 0.9333075257265804 | years 9.6
+P/S now 2.41 | 5y med 1.54 | 10y med 1.98 | Z 0.9042013267346485 | years 9.6
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -3370,16 +3368,16 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     51.44  shares      1,962M  cap $    100.9B  rev $   79.03B  P/S     1.28
   2024-12-31  price     70.39  shares      1,940M  cap $    136.6B  rev $   78.30B  P/S     1.74
   2025-12-31  price    116.69  shares      1,873M  cap $    218.6B  rev $   84.82B  P/S     2.58
-  2026-12-31  price    110.65  shares      1,873M  cap $    207.3B  rev $   85.22B  P/S     2.43
+  2026-12-31  price    109.70  shares      1,873M  cap $    205.5B  rev $   85.22B  P/S     2.41
 
 ==============================================================================
 CLX
 ==============================================================================
 
 FLAGGED FOR:
-  - newest revenue figure was filed 246 days ago, so the denominator is stale
+  - newest revenue figure was filed 247 days ago, so the denominator is stale
 
-P/S now 1.85 | 5y med 2.49 | 10y med 2.80 | Z -1.9256354741900419 | years 9.8
+P/S now 1.83 | 5y med 2.48 | 10y med 2.80 | Z -1.9802290942672485 | years 9.7
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -3495,7 +3493,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    142.59  shares        125M  cap $     17.8B  rev $    7.04B  P/S     2.53
   2024-12-31  price    162.41  shares        125M  cap $     20.2B  rev $    7.47B  P/S     2.71
   2025-12-31  price    100.83  shares        122M  cap $     12.3B  rev $    6.77B  P/S     1.82
-  2026-12-31  price    102.74  shares        122M  cap $     12.5B  rev $    6.76B  P/S     1.85
+  2026-12-31  price    101.58  shares        122M  cap $     12.4B  rev $    6.76B  P/S     1.83
 
 ==============================================================================
 COHR
@@ -3504,7 +3502,7 @@ COHR
 FLAGGED FOR:
   - the share count moved +42% within six months, ending 2020-03-31, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 6.25 | 5y med 2.30 | 10y med 2.31 | Z 1.8270632630304307 | years 10.0
+P/S now 6.12 | 5y med 2.30 | 10y med 2.31 | Z 1.78496778340423 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -3618,16 +3616,16 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     43.53  shares        150M  cap $      6.5B  rev $    4.87B  P/S     1.34
   2024-12-31  price     94.73  shares        160M  cap $     15.2B  rev $    5.00B  P/S     3.03
   2025-12-31  price    184.57  shares        193M  cap $     35.6B  rev $    6.04B  P/S     5.89
-  2026-12-31  price    244.52  shares        202M  cap $     49.4B  rev $    7.91B  P/S     6.25
+  2026-12-31  price    239.46  shares        202M  cap $     48.4B  rev $    7.91B  P/S     6.12
 
 ==============================================================================
 ED
 ==============================================================================
 
 FLAGGED FOR:
-  - newest revenue figure was filed 239 days ago, so the denominator is stale
+  - newest revenue figure was filed 240 days ago, so the denominator is stale
 
-P/S now 2.49 | 5y med 2.24 | 10y med 2.17 | Z 1.7477448880699917 | years 9.8
+P/S now 2.47 | 5y med 2.24 | 10y med 2.17 | Z 1.6565981349458785 | years 9.8
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -3746,7 +3744,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     90.97  shares        350M  cap $     31.8B  rev $   14.80B  P/S     2.15
   2024-12-31  price     89.23  shares        347M  cap $     31.0B  rev $   15.43B  P/S     2.01
   2025-12-31  price     99.32  shares        359M  cap $     35.6B  rev $   16.78B  P/S     2.12
-  2026-12-31  price    116.61  shares        372M  cap $     43.3B  rev $   17.39B  P/S     2.49
+  2026-12-31  price    115.80  shares        372M  cap $     43.0B  rev $   17.39B  P/S     2.47
 
 ==============================================================================
 CEG
@@ -3856,7 +3854,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    116.89  shares        325M  cap $     38.0B  rev $   21.58B  P/S     1.76
   2024-12-31  price    223.71  shares        315M  cap $     70.5B  rev $   19.43B  P/S     3.63
   2025-12-31  price    353.27  shares        314M  cap $    110.9B  rev $   21.50B  P/S     5.16
-  2026-12-31  price    270.99  shares        360M  cap $     97.6B  rev $   24.78B  P/S     3.94
+  2026-12-31  price    267.20  shares        360M  cap $     96.2B  rev $   24.78B  P/S     3.88
 
 ==============================================================================
 CRH
@@ -3957,7 +3955,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     69.16  shares        737M  cap $     50.9B  rev $   32.72B  P/S     1.56
   2024-12-31  price     92.52  shares        690M  cap $     63.8B  rev $   35.39B  P/S     1.80
   2025-12-31  price    124.80  shares        677M  cap $     84.5B  rev $   36.90B  P/S     2.29
-  2026-12-31  price     86.26  shares        669M  cap $     57.7B  rev $   38.96B  P/S     1.48
+  2026-12-31  price     85.27  shares        669M  cap $     57.1B  rev $   38.96B  P/S     1.46
 
 ==============================================================================
 CRWD
@@ -3966,7 +3964,7 @@ CRWD
 FLAGGED FOR:
   - the share count moved +48% within six months, ending 2020-11-02, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 49.83 | 5y med 24.87 | 10y med 27.49 | Z 1.2810937579873165 | years 6.8
+P/S now 49.37 | 5y med 24.87 | 10y med 27.50 | Z 1.2587106707578262 | years 6.8
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -4072,7 +4070,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     63.83  shares        975M  cap $     62.2B  rev $    2.85B  P/S    21.86
   2024-12-31  price     85.54  shares      1,003M  cap $     85.8B  rev $    3.74B  P/S    22.94
   2025-12-31  price    117.19  shares      1,005M  cap $    117.8B  rev $    4.57B  P/S    25.81
-  2026-12-31  price    272.10  shares      1,052M  cap $    286.3B  rev $    5.75B  P/S    49.83
+  2026-12-31  price    269.57  shares      1,052M  cap $    283.6B  rev $    5.75B  P/S    49.37
 
 ==============================================================================
 DELL
@@ -4081,7 +4079,7 @@ DELL
 FLAGGED FOR:
   - the share count moved +85% within six months, ending 2019-05-03, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 1.30 | 5y med 0.79 | 10y med 0.35 | Z 1.484622503773298 | years 9.7
+P/S now 1.30 | 5y med 0.79 | 10y med 0.35 | Z 1.4778396472295443 | years 9.8
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -4201,7 +4199,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     76.50  shares        740M  cap $     56.6B  rev $   91.15B  P/S     0.62
   2024-12-31  price    115.24  shares        722M  cap $     83.2B  rev $   93.95B  P/S     0.89
   2025-12-31  price    125.88  shares        689M  cap $     86.7B  rev $  104.09B  P/S     0.83
-  2026-12-31  price    359.36  shares        650M  cap $    233.6B  rev $  179.13B  P/S     1.30
+  2026-12-31  price    357.60  shares        650M  cap $    232.4B  rev $  179.13B  P/S     1.30
 
 ==============================================================================
 DVN
@@ -4210,7 +4208,7 @@ DVN
 FLAGGED FOR:
   - the share count is 80% higher than a year ago, on 2026-10-07 -- the multiples before that point are built on a different share base, so the median is not a like-for-like comparison with today
 
-P/S now 2.17 | 5y med 1.82 | 10y med 1.81 | Z 0.35404062366527533 | years 8.8
+P/S now 2.17 | 5y med 1.82 | 10y med 1.81 | Z 0.35348331859140825 | years 8.8
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -4324,7 +4322,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     45.30  shares        643M  cap $     29.1B  rev $   15.67B  P/S     1.86
   2024-12-31  price     32.73  shares        634M  cap $     20.8B  rev $   15.25B  P/S     1.36
   2025-12-31  price     36.63  shares        633M  cap $     23.2B  rev $   17.34B  P/S     1.34
-  2026-12-31  price     44.03  shares      1,146M  cap $     50.5B  rev $   23.22B  P/S     2.17
+  2026-12-31  price     44.02  shares      1,146M  cap $     50.4B  rev $   23.22B  P/S     2.17
 
 ==============================================================================
 FANG
@@ -4333,7 +4331,7 @@ FANG
 FLAGGED FOR:
   - the share count moved +62% within six months, ending 2025-03-31, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 2.64 | 5y med 3.29 | 10y med 3.37 | Z -0.6017882370973697 | years 7.8
+P/S now 2.64 | 5y med 3.29 | 10y med 3.37 | Z -0.6058305591718866 | years 7.8
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -4448,16 +4446,16 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    155.08  shares        180M  cap $     28.0B  rev $    8.21B  P/S     3.41
   2024-12-31  price    163.83  shares        214M  cap $     35.0B  rev $    9.58B  P/S     3.65
   2025-12-31  price    150.33  shares        289M  cap $     43.5B  rev $   15.36B  P/S     2.83
-  2026-12-31  price    174.69  shares        281M  cap $     49.1B  rev $   18.61B  P/S     2.64
+  2026-12-31  price    174.43  shares        281M  cap $     49.1B  rev $   18.61B  P/S     2.64
 
 ==============================================================================
 DLR
 ==============================================================================
 
 FLAGGED FOR:
-  - newest revenue figure was filed 245 days ago, so the denominator is stale
+  - newest revenue figure was filed 246 days ago, so the denominator is stale
 
-P/S now 9.47 | 5y med 8.96 | 10y med 8.74 | Z 0.42217031085312656 | years 9.8
+P/S now 9.33 | 5y med 8.96 | 10y med 8.74 | Z 0.3333399425295142 | years 9.8
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -4575,17 +4573,17 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    134.58  shares        311M  cap $     41.9B  rev $    5.34B  P/S     7.85
   2024-12-31  price    177.33  shares        332M  cap $     58.8B  rev $    5.49B  P/S    10.71
   2025-12-31  price    154.71  shares        348M  cap $     53.8B  rev $    5.91B  P/S     9.10
-  2026-12-31  price    169.92  shares        353M  cap $     60.0B  rev $    6.34B  P/S     9.47
+  2026-12-31  price    167.53  shares        353M  cap $     59.2B  rev $    6.34B  P/S     9.33
 
 ==============================================================================
 D
 ==============================================================================
 
 FLAGGED FOR:
-  - newest revenue figure was filed 245 days ago, so the denominator is stale
+  - newest revenue figure was filed 246 days ago, so the denominator is stale
   - the derived quarters disagreed with the company's own reported annual total at 10 of 19 year ends; the reported figures have been used instead, but the quarterly series is unreliable
 
-P/S now 3.35 | 5y med 3.30 | 10y med 3.84 | Z -0.7311081316990752 | years 9.8
+P/S now 3.32 | 5y med 3.30 | 10y med 3.84 | Z -0.7779105996252778 | years 9.8
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -4706,16 +4704,16 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     47.00  shares        837M  cap $     39.3B  rev $   14.10B  P/S     2.79
   2024-12-31  price     53.86  shares        839M  cap $     45.2B  rev $   14.30B  P/S     3.16
   2025-12-31  price     58.59  shares        855M  cap $     50.1B  rev $   15.71B  P/S     3.19
-  2026-12-31  price     66.26  shares        880M  cap $     58.3B  rev $   17.41B  P/S     3.35
+  2026-12-31  price     65.65  shares        880M  cap $     57.8B  rev $   17.41B  P/S     3.32
 
 ==============================================================================
 DOW
 ==============================================================================
 
 FLAGGED FOR:
-  - newest revenue figure was filed 252 days ago, so the denominator is stale
+  - newest revenue figure was filed 253 days ago, so the denominator is stale
 
-P/S now 0.48 | 5y med 0.69 | 10y med 0.74 | Z -1.399071038029733 | years 6.6
+P/S now 0.49 | 5y med 0.69 | 10y med 0.74 | Z -1.375382827116055 | years 6.6
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -4826,16 +4824,16 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     54.84  shares        710M  cap $     38.9B  rev $   45.86B  P/S     0.85
   2024-12-31  price     40.13  shares        705M  cap $     28.3B  rev $   43.18B  P/S     0.66
   2025-12-31  price     23.38  shares        712M  cap $     16.6B  rev $   40.91B  P/S     0.41
-  2026-12-31  price     26.21  shares        727M  cap $     19.1B  rev $   39.33B  P/S     0.48
+  2026-12-31  price     26.39  shares        727M  cap $     19.2B  rev $   39.33B  P/S     0.49
 
 ==============================================================================
 DTE
 ==============================================================================
 
 FLAGGED FOR:
-  - newest revenue figure was filed 246 days ago, so the denominator is stale
+  - newest revenue figure was filed 247 days ago, so the denominator is stale
 
-P/S now 1.70 | 5y med 1.78 | 10y med 1.53 | Z 0.4538157404627833 | years 9.7
+P/S now 1.69 | 5y med 1.78 | 10y med 1.53 | Z 0.4210955459793173 | years 9.7
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -4956,16 +4954,16 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    110.26  shares        206M  cap $     22.7B  rev $   13.83B  P/S     1.64
   2024-12-31  price    120.75  shares        207M  cap $     25.0B  rev $   12.41B  P/S     2.01
   2025-12-31  price    128.98  shares        207M  cap $     26.7B  rev $   14.82B  P/S     1.80
-  2026-12-31  price    135.00  shares        208M  cap $     28.1B  rev $   16.52B  P/S     1.70
+  2026-12-31  price    134.20  shares        208M  cap $     27.9B  rev $   16.52B  P/S     1.69
 
 ==============================================================================
 DUK
 ==============================================================================
 
 FLAGGED FOR:
-  - newest revenue figure was filed 241 days ago, so the denominator is stale
+  - newest revenue figure was filed 242 days ago, so the denominator is stale
 
-P/S now 3.07 | 5y med 2.92 | 10y med 2.74 | Z 0.9140874804732332 | years 9.8
+P/S now 3.04 | 5y med 2.92 | 10y med 2.74 | Z 0.8495681983740844 | years 9.8
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -5086,7 +5084,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     97.04  shares        771M  cap $     74.8B  rev $   28.90B  P/S     2.59
   2024-12-31  price    107.74  shares        772M  cap $     83.2B  rev $   30.02B  P/S     2.77
   2025-12-31  price    117.21  shares        777M  cap $     91.1B  rev $   31.21B  P/S     2.92
-  2026-12-31  price    127.99  shares        779M  cap $     99.7B  rev $   32.52B  P/S     3.07
+  2026-12-31  price    127.08  shares        779M  cap $     99.0B  rev $   32.52B  P/S     3.04
 
 ==============================================================================
 ECHO
@@ -5095,7 +5093,7 @@ ECHO
 FLAGGED FOR:
   - the share count is 122144% higher than a year ago, on 2026-06-30 -- the multiples before that point are built on a different share base, so the median is not a like-for-like comparison with today
 
-P/S now 2.87 | 5y med 0.07 | 10y med 1.61 | Z 0.66245466758417 | years 10.0
+P/S now 2.86 | 5y med 0.07 | 10y med 1.61 | Z 0.6603792530864132 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -5218,16 +5216,16 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     16.57  shares         84M  cap $      1.4B  rev $    1.98B  P/S     0.70
   2024-12-31  price     22.90  shares          0M  cap $      0.0B  rev $   16.02B  P/S     0.00
   2025-12-31  price    108.70  shares        288M  cap $     31.3B  rev $   15.18B  P/S     2.06
-  2026-12-31  price     99.52  shares        351M  cap $     35.0B  rev $   12.17B  P/S     2.87
+  2026-12-31  price     98.90  shares        351M  cap $     34.8B  rev $   12.17B  P/S     2.86
 
 ==============================================================================
 EIX
 ==============================================================================
 
 FLAGGED FOR:
-  - newest revenue figure was filed 248 days ago, so the denominator is stale
+  - newest revenue figure was filed 249 days ago, so the denominator is stale
 
-P/S now 1.27 | 5y med 1.52 | 10y med 1.62 | Z -1.5161873839240212 | years 9.7
+P/S now 1.26 | 5y med 1.52 | 10y med 1.62 | Z -1.5417044846531711 | years 9.7
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -5339,16 +5337,16 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     71.49  shares        385M  cap $     27.5B  rev $   16.65B  P/S     1.65
   2024-12-31  price     79.84  shares        388M  cap $     31.0B  rev $   17.32B  P/S     1.79
   2025-12-31  price     60.02  shares        386M  cap $     23.2B  rev $   18.09B  P/S     1.28
-  2026-12-31  price     64.27  shares        387M  cap $     24.9B  rev $   19.61B  P/S     1.27
+  2026-12-31  price     64.00  shares        387M  cap $     24.8B  rev $   19.61B  P/S     1.26
 
 ==============================================================================
 ETR
 ==============================================================================
 
 FLAGGED FOR:
-  - newest revenue figure was filed 245 days ago, so the denominator is stale
+  - newest revenue figure was filed 246 days ago, so the denominator is stale
 
-P/S now 3.67 | 5y med 2.03 | 10y med 1.88 | Z 1.986384489335523 | years 9.8
+P/S now 3.64 | 5y med 2.03 | 10y med 1.88 | Z 1.956053914590764 | years 9.8
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -5468,7 +5466,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     50.59  shares        424M  cap $     21.5B  rev $   12.70B  P/S     1.69
   2024-12-31  price     75.82  shares        432M  cap $     32.7B  rev $   11.86B  P/S     2.76
   2025-12-31  price     92.43  shares        450M  cap $     41.6B  rev $   12.73B  P/S     3.27
-  2026-12-31  price    105.57  shares        463M  cap $     48.8B  rev $   13.29B  P/S     3.67
+  2026-12-31  price    104.55  shares        463M  cap $     48.4B  rev $   13.29B  P/S     3.64
 
 ==============================================================================
 EQT
@@ -5477,7 +5475,7 @@ EQT
 FLAGGED FOR:
   - the share count moved +53% within six months, ending 2018-07-02, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 3.17 | 5y med 3.51 | 10y med 2.33 | Z 0.5340139396417247 | years 9.8
+P/S now 3.16 | 5y med 3.51 | 10y med 2.34 | Z 0.531531189096728 | years 9.8
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -5593,17 +5591,17 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     38.66  shares        416M  cap $     16.1B  rev $    8.35B  P/S     1.93
   2024-12-31  price     46.11  shares        515M  cap $     23.7B  rev $    5.69B  P/S     4.17
   2025-12-31  price     53.60  shares        616M  cap $     33.0B  rev $    7.88B  P/S     4.19
-  2026-12-31  price     47.06  shares        629M  cap $     29.6B  rev $    9.35B  P/S     3.17
+  2026-12-31  price     46.98  shares        629M  cap $     29.6B  rev $    9.35B  P/S     3.16
 
 ==============================================================================
 EVRG
 ==============================================================================
 
 FLAGGED FOR:
-  - newest revenue figure was filed 239 days ago, so the denominator is stale
+  - newest revenue figure was filed 240 days ago, so the denominator is stale
   - the share count moved +88% within six months, ending 2018-10-01, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 3.41 | 5y med 2.68 | 10y med 2.79 | Z 1.6240031908270505 | years 9.6
+P/S now 3.38 | 5y med 2.68 | 10y med 2.79 | Z 1.554402240944389 | years 9.6
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -5709,16 +5707,16 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     52.20  shares        230M  cap $     12.0B  rev $    5.42B  P/S     2.22
   2024-12-31  price     61.55  shares        231M  cap $     14.2B  rev $    5.64B  P/S     2.52
   2025-12-31  price     72.49  shares        234M  cap $     16.9B  rev $    5.64B  P/S     3.00
-  2026-12-31  price     83.31  shares        236M  cap $     19.6B  rev $    5.76B  P/S     3.41
+  2026-12-31  price     82.57  shares        236M  cap $     19.5B  rev $    5.76B  P/S     3.38
 
 ==============================================================================
 EXC
 ==============================================================================
 
 FLAGGED FOR:
-  - newest revenue figure was filed 240 days ago, so the denominator is stale
+  - newest revenue figure was filed 241 days ago, so the denominator is stale
 
-P/S now 1.81 | 5y med 1.92 | 10y med 1.69 | Z 0.40222564686143486 | years 9.8
+P/S now 1.79 | 5y med 1.92 | 10y med 1.69 | Z 0.38316916192668116 | years 9.8
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -5838,7 +5836,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     35.90  shares        997M  cap $     35.8B  rev $   21.03B  P/S     1.70
   2024-12-31  price     37.64  shares      1,003M  cap $     37.8B  rev $   22.93B  P/S     1.65
   2025-12-31  price     43.59  shares      1,012M  cap $     44.1B  rev $   24.32B  P/S     1.81
-  2026-12-31  price     43.61  shares      1,026M  cap $     44.7B  rev $   24.79B  P/S     1.81
+  2026-12-31  price     43.17  shares      1,026M  cap $     44.3B  rev $   24.79B  P/S     1.79
 
 ==============================================================================
 EXE
@@ -5847,7 +5845,7 @@ EXE
 FLAGGED FOR:
   - the share count moved +964% within six months, ending 2021-03-31, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 1.41 | 5y med 1.73 | 10y med 1.62 | Z -0.16857533835156377 | years 5.9
+P/S now 1.41 | 5y med 1.73 | 10y med 1.62 | Z -0.16591324315667816 | years 5.9
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -5960,7 +5958,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     76.94  shares        143M  cap $     11.0B  rev $   10.90B  P/S     1.01
   2024-12-31  price     99.55  shares        157M  cap $     15.6B  rev $    4.18B  P/S     3.74
   2025-12-31  price    110.36  shares        240M  cap $     26.5B  rev $   10.85B  P/S     2.44
-  2026-12-31  price     82.53  shares        237M  cap $     19.6B  rev $   13.91B  P/S     1.41
+  2026-12-31  price     82.69  shares        237M  cap $     19.6B  rev $   13.91B  P/S     1.41
 
 ==============================================================================
 EXR
@@ -5970,7 +5968,7 @@ FLAGGED FOR:
   - share count jumps +30% in one day on 2024-04-01 with no split or corporate action to explain it
   - the share count moved +53% within six months, ending 2024-04-01, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 9.93 | 5y med 10.59 | 10y med 10.83 | Z -0.645220546852903 | years 10.0
+P/S now 9.79 | 5y med 10.57 | 10y med 10.83 | Z -0.7150288074952613 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -6089,16 +6087,16 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    160.33  shares        195M  cap $     31.3B  rev $    2.27B  P/S    13.80
   2024-12-31  price    149.60  shares        212M  cap $     31.7B  rev $    3.23B  P/S     9.79
   2025-12-31  price    130.22  shares        212M  cap $     27.6B  rev $    3.34B  P/S     8.25
-  2026-12-31  price    156.72  shares        220M  cap $     34.5B  rev $    3.48B  P/S     9.93
+  2026-12-31  price    154.52  shares        220M  cap $     34.0B  rev $    3.48B  P/S     9.79
 
 ==============================================================================
 FRT
 ==============================================================================
 
 FLAGGED FOR:
-  - newest revenue figure was filed 245 days ago, so the denominator is stale
+  - newest revenue figure was filed 246 days ago, so the denominator is stale
 
-P/S now 7.23 | 5y med 7.40 | 10y med 8.26 | Z -0.88984640576899 | years 9.8
+P/S now 7.12 | 5y med 7.40 | 10y med 8.26 | Z -0.9687476723582583 | years 9.8
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -6211,14 +6209,14 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    103.05  shares         81M  cap $      8.4B  rev $    1.12B  P/S     7.48
   2024-12-31  price    111.95  shares         84M  cap $      9.4B  rev $    1.18B  P/S     7.91
   2025-12-31  price    100.80  shares         86M  cap $      8.7B  rev $    1.25B  P/S     6.94
-  2026-12-31  price    109.41  shares         87M  cap $      9.5B  rev $    1.31B  P/S     7.23
+  2026-12-31  price    107.66  shares         87M  cap $      9.3B  rev $    1.31B  P/S     7.12
 
 ==============================================================================
 FERG
 ==============================================================================
 
 FLAGGED FOR:
-  - newest revenue figure was filed 388 days ago, so the denominator is stale
+  - newest revenue figure was filed 389 days ago, so the denominator is stale
   - 27 of the months in the window are valued on a revenue figure that was already up to 615 days old, and there is not enough history left to measure without them, so the median rests on them
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -6305,7 +6303,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    193.07  shares        205M  cap $     39.5B  rev $   29.73B  P/S     1.33
   2024-12-31  price    173.57  shares        201M  cap $     34.8B  rev $   29.73B  P/S     1.17
   2025-12-31  price    222.63  shares        196M  cap $     43.7B  rev $   31.16B  P/S     1.40
-  2026-12-31  price    238.90  shares        194M  cap $     46.4B  rev $   31.16B  P/S     1.49
+  2026-12-31  price    235.18  shares        194M  cap $     45.7B  rev $   31.16B  P/S     1.47
 
 ==============================================================================
 FIS
@@ -6315,7 +6313,7 @@ FLAGGED FOR:
   - share count jumps +39% in one day on 2020-03-31 with no split or corporate action to explain it
   - the share count moved +91% within six months, ending 2020-03-31, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 0.96 | 5y med 3.91 | 10y med 4.24 | Z -3.6584395481863594 | years 10.0
+P/S now 0.96 | 5y med 3.91 | 10y med 4.24 | Z -3.646293283635541 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -6429,7 +6427,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     60.07  shares        592M  cap $     35.6B  rev $    9.85B  P/S     3.61
   2024-12-31  price     80.77  shares        555M  cap $     44.8B  rev $   10.04B  P/S     4.46
   2025-12-31  price     66.46  shares        525M  cap $     34.9B  rev $   10.46B  P/S     3.33
-  2026-12-31  price     23.96  shares        517M  cap $     12.4B  rev $   12.94B  P/S     0.96
+  2026-12-31  price     23.98  shares        517M  cap $     12.4B  rev $   12.94B  P/S     0.96
 
 ==============================================================================
 FITB
@@ -6555,16 +6553,16 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     34.49  shares        688M  cap $     23.7B  rev $    0.14B  P/S   165.86
   2024-12-31  price     42.28  shares        687M  cap $     29.1B  rev $    0.11B  P/S   269.07
   2025-12-31  price     46.81  shares        673M  cap $     31.5B  rev $    0.08B  P/S   379.28
-  2026-12-31  price     46.40  shares        917M  cap $     42.6B  rev $    0.09B  P/S   500.63
+  2026-12-31  price     45.76  shares        917M  cap $     42.0B  rev $    0.09B  P/S   493.73
 
 ==============================================================================
 FE
 ==============================================================================
 
 FLAGGED FOR:
-  - newest revenue figure was filed 248 days ago, so the denominator is stale
+  - newest revenue figure was filed 249 days ago, so the denominator is stale
 
-P/S now 1.69 | 5y med 1.79 | 10y med 1.77 | Z 0.003859919377357503 | years 9.7
+P/S now 1.68 | 5y med 1.79 | 10y med 1.77 | Z -0.04138933302604659 | years 9.7
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -6685,7 +6683,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     36.66  shares        574M  cap $     21.0B  rev $   12.90B  P/S     1.63
   2024-12-31  price     39.78  shares        577M  cap $     23.0B  rev $   13.44B  P/S     1.71
   2025-12-31  price     44.77  shares        578M  cap $     25.9B  rev $   14.47B  P/S     1.79
-  2026-12-31  price     45.36  shares        580M  cap $     26.3B  rev $   15.53B  P/S     1.69
+  2026-12-31  price     44.92  shares        580M  cap $     26.1B  rev $   15.53B  P/S     1.68
 
 ==============================================================================
 FISV
@@ -6695,7 +6693,7 @@ FLAGGED FOR:
   - share count jumps +32% in one day on 2020-03-31 with no split or corporate action to explain it
   - the share count moved +73% within six months, ending 2020-03-31, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 1.24 | 5y med 4.07 | 10y med 4.80 | Z -2.801924277876854 | years 10.0
+P/S now 1.23 | 5y med 4.07 | 10y med 4.80 | Z -2.81491595441254 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -6815,7 +6813,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    132.84  shares        620M  cap $     82.4B  rev $   18.81B  P/S     4.38
   2024-12-31  price    205.42  shares        582M  cap $    119.6B  rev $   20.12B  P/S     5.94
   2025-12-31  price     67.17  shares        549M  cap $     36.9B  rev $   21.16B  P/S     1.74
-  2026-12-31  price     48.39  shares        533M  cap $     25.8B  rev $   20.80B  P/S     1.24
+  2026-12-31  price     47.99  shares        533M  cap $     25.6B  rev $   20.80B  P/S     1.23
 
 ==============================================================================
 GRMN
@@ -6825,7 +6823,7 @@ FLAGGED FOR:
   - share count jumps +101371% in one day on 2015-06-29 with no split or corporate action to explain it
   - the share count moved -100% within six months, ending 2015-09-28, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 7.07 | 5y med 5.64 | 10y med 4.79 | Z 0.574130687041909 | years 10.0
+P/S now 7.01 | 5y med 5.64 | 10y med 4.79 | Z 0.5706450499505652 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -6943,7 +6941,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    128.54  shares        192M  cap $     24.7B  rev $    5.05B  P/S     4.88
   2024-12-31  price    206.26  shares        193M  cap $     39.9B  rev $    5.96B  P/S     6.69
   2025-12-31  price    202.85  shares        194M  cap $     39.3B  rev $    6.94B  P/S     5.66
-  2026-12-31  price    287.82  shares        194M  cap $     55.7B  rev $    7.89B  P/S     7.07
+  2026-12-31  price    285.51  shares        194M  cap $     55.3B  rev $    7.89B  P/S     7.01
 
 ==============================================================================
 GE
@@ -6952,7 +6950,7 @@ GE
 FLAGGED FOR:
   - the derived quarters disagreed with the company's own reported annual total at 11 of 19 year ends; the reported figures have been used instead, but the quarterly series is unreliable
 
-P/S now 7.00 | 5y med 4.90 | 10y med 1.10 | Z 1.5497372572395223 | years 10.0
+P/S now 6.79 | 5y med 4.90 | 10y med 1.10 | Z 1.5174872383730402 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -7076,7 +7074,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    101.86  shares      1,099M  cap $    111.9B  rev $   49.37B  P/S     2.27
   2024-12-31  price    166.79  shares      1,094M  cap $    182.5B  rev $   37.35B  P/S     4.89
   2025-12-31  price    308.03  shares      1,068M  cap $    329.0B  rev $   43.95B  P/S     7.49
-  2026-12-31  price    351.43  shares      1,047M  cap $    367.9B  rev $   52.58B  P/S     7.00
+  2026-12-31  price    340.96  shares      1,047M  cap $    357.0B  rev $   52.58B  P/S     6.79
 
 ==============================================================================
 GEHC
@@ -7178,7 +7176,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     77.32  shares        458M  cap $     35.4B  rev $   17.59B  P/S     2.01
   2024-12-31  price     78.18  shares        459M  cap $     35.9B  rev $   19.56B  P/S     1.83
   2025-12-31  price     82.02  shares        458M  cap $     37.6B  rev $   20.25B  P/S     1.86
-  2026-12-31  price     79.27  shares        455M  cap $     36.1B  rev $   21.64B  P/S     1.67
+  2026-12-31  price     79.07  shares        455M  cap $     36.0B  rev $   21.64B  P/S     1.66
 
 ==============================================================================
 GEV
@@ -7276,7 +7274,7 @@ CORPORATE ACTIONS: []
 P/S SERIES, YEARLY SAMPLE
   2024-12-31  price    328.93  shares        278M  cap $     91.4B  rev $   29.65B  P/S     3.08
   2025-12-31  price    653.57  shares        276M  cap $    180.4B  rev $   37.67B  P/S     4.79
-  2026-12-31  price    807.05  shares        270M  cap $    217.9B  rev $   44.04B  P/S     4.95
+  2026-12-31  price    796.68  shares        270M  cap $    215.1B  rev $   44.04B  P/S     4.88
 
 ==============================================================================
 GEN
@@ -7285,7 +7283,7 @@ GEN
 FLAGGED FOR:
   - trailing revenue falls 46% around 2018-03-30, 31x this company's usual move between filings, at the exact point the source concept changes from mixed to RevenueFromContractWithCustomerExcludingAssessedTax
 
-P/S now 4.02 | 5y med 4.05 | 10y med 4.60 | Z -0.4971181691121917 | years 10.0
+P/S now 3.99 | 5y med 4.05 | 10y med 4.60 | Z -0.5249578277601935 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -7404,7 +7402,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     22.82  shares        645M  cap $     14.7B  rev $    3.75B  P/S     3.93
   2024-12-31  price     27.38  shares        624M  cap $     17.1B  rev $    3.85B  P/S     4.44
   2025-12-31  price     27.19  shares        624M  cap $     17.0B  rev $    4.47B  P/S     3.79
-  2026-12-31  price     34.86  shares        603M  cap $     21.0B  rev $    5.23B  P/S     4.02
+  2026-12-31  price     34.59  shares        603M  cap $     20.9B  rev $    5.23B  P/S     3.99
 
 ==============================================================================
 GPN
@@ -7413,7 +7411,7 @@ GPN
 FLAGGED FOR:
   - the share count moved +91% within six months, ending 2020-03-31, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 2.04 | 5y med 3.23 | 10y med 4.11 | Z -1.799347594713336 | years 10.0
+P/S now 2.03 | 5y med 3.23 | 10y med 4.11 | Z -1.8178357478630829 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -7523,7 +7521,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    127.00  shares        261M  cap $     33.2B  rev $    9.47B  P/S     3.50
   2024-12-31  price    112.06  shares        255M  cap $     28.6B  rev $    6.55B  P/S     4.36
   2025-12-31  price     77.40  shares        242M  cap $     18.7B  rev $    7.74B  P/S     2.42
-  2026-12-31  price     87.23  shares        269M  cap $     23.5B  rev $   11.49B  P/S     2.04
+  2026-12-31  price     86.50  shares        269M  cap $     23.3B  rev $   11.49B  P/S     2.03
 
 ==============================================================================
 GDDY
@@ -7532,7 +7530,7 @@ GDDY
 FLAGGED FOR:
   - the share count moved +90% within six months, ending 2024-01-02, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 2.66 | 5y med 2.51 | 10y med 1.99 | Z 0.35592252859035894 | years 10.0
+P/S now 2.68 | 5y med 2.52 | 10y med 1.99 | Z 0.37724683391626895 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -7643,7 +7641,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    106.16  shares         80M  cap $      8.5B  rev $    4.19B  P/S     2.02
   2024-12-31  price    197.37  shares        145M  cap $     28.7B  rev $    4.48B  P/S     6.40
   2025-12-31  price    124.08  shares        141M  cap $     17.4B  rev $    4.87B  P/S     3.58
-  2026-12-31  price    105.48  shares        131M  cap $     13.8B  rev $    5.18B  P/S     2.66
+  2026-12-31  price    106.46  shares        131M  cap $     13.9B  rev $    5.18B  P/S     2.68
 
 ==============================================================================
 HBAN
@@ -7652,7 +7650,7 @@ HBAN
 FLAGGED FOR:
   - the share count is 38% higher than a year ago, on 2021-09-30 -- the multiples before that point are built on a different share base, so the median is not a like-for-like comparison with today
 
-P/S now 14.53 | 5y med 15.98 | 10y med 16.15 | Z -0.30138532148092345 | years 7.9
+P/S now 14.49 | 5y med 15.98 | 10y med 16.15 | Z -0.3158229404966468 | years 7.9
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -7766,7 +7764,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     12.72  shares      1,468M  cap $     18.7B  rev $    1.39B  P/S    13.43
   2024-12-31  price     16.27  shares      1,476M  cap $     24.0B  rev $    1.41B  P/S    17.02
   2025-12-31  price     17.35  shares      1,505M  cap $     26.1B  rev $    1.56B  P/S    16.72
-  2026-12-31  price     13.26  shares      2,047M  cap $     27.1B  rev $    1.87B  P/S    14.53
+  2026-12-31  price     13.22  shares      2,047M  cap $     27.1B  rev $    1.87B  P/S    14.49
 
 ==============================================================================
 IR
@@ -7775,7 +7773,7 @@ IR
 FLAGGED FOR:
   - the share count moved +102% within six months, ending 2020-09-30, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 4.07 | 5y med 4.28 | 10y med 4.15 | Z 0.16759310744685027 | years 9.6
+P/S now 3.99 | 5y med 4.28 | 10y med 4.15 | Z 0.11185807848218224 | years 9.6
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -7882,7 +7880,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     77.34  shares        409M  cap $     31.6B  rev $    6.68B  P/S     4.74
   2024-12-31  price     90.46  shares        407M  cap $     36.8B  rev $    7.16B  P/S     5.15
   2025-12-31  price     79.22  shares        401M  cap $     31.8B  rev $    7.46B  P/S     4.26
-  2026-12-31  price     83.69  shares        391M  cap $     32.7B  rev $    8.05B  P/S     4.07
+  2026-12-31  price     82.15  shares        391M  cap $     32.1B  rev $    8.05B  P/S     3.99
 
 ==============================================================================
 ICE
@@ -7891,7 +7889,7 @@ ICE
 FLAGGED FOR:
   - the share count moved +435% within six months, ending 2016-06-30, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 7.29 | 5y med 7.21 | 10y med 7.41 | Z 0.03038860937554616 | years 9.8
+P/S now 7.24 | 5y med 7.21 | 10y med 7.41 | Z -0.030038482057109198 | years 9.8
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -8007,7 +8005,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    128.43  shares        565M  cap $     72.6B  rev $    9.61B  P/S     7.55
   2024-12-31  price    149.01  shares        576M  cap $     85.8B  rev $   11.40B  P/S     7.53
   2025-12-31  price    161.96  shares        575M  cap $     93.1B  rev $   12.53B  P/S     7.43
-  2026-12-31  price    180.95  shares        566M  cap $    102.4B  rev $   14.05B  P/S     7.29
+  2026-12-31  price    179.72  shares        566M  cap $    101.7B  rev $   14.05B  P/S     7.24
 
 ==============================================================================
 IFF
@@ -8016,7 +8014,7 @@ IFF
 FLAGGED FOR:
   - the share count moved +124% within six months, ending 2021-07-09, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 1.71 | 5y med 1.85 | 10y med 2.62 | Z -1.1749035936215069 | years 10.0
+P/S now 1.68 | 5y med 1.85 | 10y med 2.61 | Z -1.2216908492974852 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -8129,7 +8127,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     80.97  shares        256M  cap $     20.7B  rev $   11.62B  P/S     1.78
   2024-12-31  price     84.55  shares        256M  cap $     21.6B  rev $   11.42B  P/S     1.90
   2025-12-31  price     67.39  shares        256M  cap $     17.3B  rev $    9.40B  P/S     1.83
-  2026-12-31  price     78.42  shares        255M  cap $     20.0B  rev $   11.69B  P/S     1.71
+  2026-12-31  price     77.19  shares        255M  cap $     19.7B  rev $   11.69B  P/S     1.68
 
 ==============================================================================
 IP
@@ -8138,7 +8136,7 @@ IP
 FLAGGED FOR:
   - the share count moved +51% within six months, ending 2025-06-30, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 0.66 | 5y med 0.83 | 10y med 0.89 | Z -1.0917829551951133 | years 10.0
+P/S now 0.64 | 5y med 0.83 | 10y med 0.89 | Z -1.1972309808851807 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -8252,7 +8250,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     36.15  shares        349M  cap $     12.6B  rev $   19.45B  P/S     0.65
   2024-12-31  price     53.82  shares        354M  cap $     19.1B  rev $   15.05B  P/S     1.27
   2025-12-31  price     39.39  shares        506M  cap $     19.9B  rev $   21.55B  P/S     0.92
-  2026-12-31  price     29.94  shares        530M  cap $     15.9B  rev $   24.18B  P/S     0.66
+  2026-12-31  price     29.14  shares        530M  cap $     15.4B  rev $   24.18B  P/S     0.64
 
 ==============================================================================
 INVH
@@ -8261,7 +8259,7 @@ INVH
 FLAGGED FOR:
   - the share count moved +67% within six months, ending 2018-07-02, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 5.61 | 5y med 8.38 | 10y med 8.62 | Z -1.9899644403297188 | years 8.8
+P/S now 5.54 | 5y med 8.38 | 10y med 8.62 | Z -2.0496590054943398 | years 8.8
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -8375,7 +8373,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     34.11  shares        614M  cap $     20.9B  rev $    2.39B  P/S     8.77
   2024-12-31  price     31.97  shares        614M  cap $     19.6B  rev $    2.58B  P/S     7.59
   2025-12-31  price     27.79  shares        613M  cap $     17.0B  rev $    2.70B  P/S     6.30
-  2026-12-31  price     27.28  shares        596M  cap $     16.3B  rev $    2.90B  P/S     5.61
+  2026-12-31  price     26.93  shares        596M  cap $     16.0B  rev $    2.90B  P/S     5.54
 
 ==============================================================================
 IQV
@@ -8384,7 +8382,7 @@ IQV
 FLAGGED FOR:
   - the share count moved +94% within six months, ending 2017-04-10, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 2.66 | 5y med 2.62 | 10y med 2.65 | Z 0.05778376343521006 | years 10.0
+P/S now 2.65 | 5y med 2.62 | 10y med 2.65 | Z 0.03657883495600258 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -8498,7 +8496,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    231.38  shares        187M  cap $     43.2B  rev $   14.86B  P/S     2.91
   2024-12-31  price    196.51  shares        183M  cap $     36.0B  rev $   15.31B  P/S     2.35
   2025-12-31  price    225.41  shares        174M  cap $     39.1B  rev $   15.90B  P/S     2.46
-  2026-12-31  price    274.02  shares        168M  cap $     46.0B  rev $   17.31B  P/S     2.66
+  2026-12-31  price    272.96  shares        168M  cap $     45.9B  rev $   17.31B  P/S     2.65
 
 ==============================================================================
 JCI
@@ -8508,7 +8506,7 @@ FLAGGED FOR:
   - share count jumps +53% in one day on 2016-03-28 with no split or corporate action to explain it
   - the share count moved +121% within six months, ending 2017-01-03, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 3.37 | 5y med 2.29 | 10y med 1.86 | Z 1.6565463923951995 | years 10.0
+P/S now 3.31 | 5y med 2.29 | 10y med 1.86 | Z 1.6056749354599336 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -8628,7 +8626,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     57.64  shares        687M  cap $     39.6B  rev $   22.33B  P/S     1.77
   2024-12-31  price     78.93  shares        665M  cap $     52.5B  rev $   22.95B  P/S     2.29
   2025-12-31  price    119.75  shares        614M  cap $     73.5B  rev $   23.60B  P/S     3.12
-  2026-12-31  price    141.53  shares        611M  cap $     86.5B  rev $   25.67B  P/S     3.37
+  2026-12-31  price    139.02  shares        611M  cap $     84.9B  rev $   25.67B  P/S     3.31
 
 ==============================================================================
 KDP
@@ -8638,7 +8636,7 @@ FLAGGED FOR:
   - share count jumps +29% in one day on 2019-04-01 with no split or corporate action to explain it
   - the share count moved +683% within six months, ending 2019-04-01, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 1.95 | 5y med 3.04 | 10y med 3.57 | Z -1.8405161330559348 | years 9.2
+P/S now 1.95 | 5y med 3.03 | 10y med 3.57 | Z -1.8467448166781328 | years 9.2
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -8751,7 +8749,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     33.32  shares      1,411M  cap $     47.0B  rev $   14.75B  P/S     3.19
   2024-12-31  price     32.12  shares      1,368M  cap $     43.9B  rev $   15.15B  P/S     2.90
   2025-12-31  price     28.01  shares      1,363M  cap $     38.2B  rev $   16.17B  P/S     2.36
-  2026-12-31  price     33.09  shares      1,366M  cap $     45.2B  rev $   23.13B  P/S     1.95
+  2026-12-31  price     33.01  shares      1,366M  cap $     45.1B  rev $   23.13B  P/S     1.95
 
 ==============================================================================
 KIM
@@ -8760,7 +8758,7 @@ KIM
 FLAGGED FOR:
   - the share count moved +43% within six months, ending 2022-03-31, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 7.63 | 5y med 7.26 | 10y med 7.03 | Z 0.4287853016694286 | years 10.0
+P/S now 7.51 | 5y med 7.26 | 10y med 7.03 | Z 0.3550528791577942 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -8881,7 +8879,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     21.31  shares        619M  cap $     13.2B  rev $    1.77B  P/S     7.45
   2024-12-31  price     23.43  shares        672M  cap $     15.7B  rev $    1.96B  P/S     8.02
   2025-12-31  price     20.27  shares        675M  cap $     13.7B  rev $    2.12B  P/S     6.45
-  2026-12-31  price     24.81  shares        672M  cap $     16.7B  rev $    2.19B  P/S     7.63
+  2026-12-31  price     24.43  shares        672M  cap $     16.4B  rev $    2.19B  P/S     7.51
 
 ==============================================================================
 KMI
@@ -8890,7 +8888,7 @@ KMI
 FLAGGED FOR:
   - the share count moved +94% within six months, ending 2015-09-30, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 4.53 | 5y med 3.24 | 10y med 3.21 | Z 1.5276025903090829 | years 10.0
+P/S now 4.44 | 5y med 3.25 | 10y med 3.21 | Z 1.436522341190945 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -9010,7 +9008,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     17.64  shares      2,238M  cap $     39.5B  rev $   14.24B  P/S     2.77
   2024-12-31  price     27.40  shares      2,220M  cap $     60.8B  rev $   13.48B  P/S     4.51
   2025-12-31  price     27.49  shares      2,223M  cap $     61.1B  rev $   14.76B  P/S     4.14
-  2026-12-31  price     34.04  shares      2,227M  cap $     75.8B  rev $   16.75B  P/S     4.53
+  2026-12-31  price     33.37  shares      2,227M  cap $     74.3B  rev $   16.75B  P/S     4.44
 
 ==============================================================================
 KKR
@@ -9019,7 +9017,7 @@ KKR
 FLAGGED FOR:
   - the share count moved +47% within six months, ending 2022-06-30, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 4.02 | 5y med 4.99 | 10y med 5.26 | Z -0.6198928594221195 | years 7.0
+P/S now 3.96 | 5y med 4.99 | 10y med 5.26 | Z -0.6608437387666277 | years 7.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -9128,7 +9126,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     82.85  shares        885M  cap $     73.3B  rev $   12.59B  P/S     5.82
   2024-12-31  price    147.91  shares        888M  cap $    131.4B  rev $   23.05B  P/S     5.70
   2025-12-31  price    127.48  shares        891M  cap $    113.6B  rev $   16.98B  P/S     6.69
-  2026-12-31  price     91.36  shares        896M  cap $     81.9B  rev $   20.35B  P/S     4.02
+  2026-12-31  price     90.00  shares        896M  cap $     80.7B  rev $   20.35B  P/S     3.96
 
 ==============================================================================
 KHC
@@ -9137,7 +9135,7 @@ KHC
 FLAGGED FOR:
   - the share count moved +56% within six months, ending 2016-10-03, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 1.15 | 5y med 1.54 | 10y med 1.65 | Z -1.1949666902351928 | years 10.0
+P/S now 1.16 | 5y med 1.54 | 10y med 1.65 | Z -1.184216327898796 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -9247,17 +9245,17 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     36.98  shares      1,235M  cap $     45.7B  rev $   27.16B  P/S     1.68
   2024-12-31  price     30.71  shares      1,215M  cap $     37.3B  rev $   26.13B  P/S     1.43
   2025-12-31  price     24.25  shares      1,187M  cap $     28.8B  rev $   25.16B  P/S     1.14
-  2026-12-31  price     23.98  shares      1,192M  cap $     28.6B  rev $   24.78B  P/S     1.15
+  2026-12-31  price     24.07  shares      1,192M  cap $     28.7B  rev $   24.78B  P/S     1.16
 
 ==============================================================================
 LHX
 ==============================================================================
 
 FLAGGED FOR:
-  - newest revenue figure was filed 428 days ago, so the denominator is stale
+  - newest revenue figure was filed 429 days ago, so the denominator is stale
   - the share count moved +87% within six months, ending 2019-09-27, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 2.38 | 5y med 2.23 | 10y med 2.51 | Z -0.39073997603679006 | years 9.3
+P/S now 2.36 | 5y med 2.23 | 10y med 2.51 | Z -0.42745921585691476 | years 9.2
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -9378,7 +9376,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    210.62  shares        191M  cap $     40.1B  rev $   18.66B  P/S     2.15
   2024-12-31  price    210.28  shares        191M  cap $     40.1B  rev $   21.14B  P/S     1.90
   2025-12-31  price    293.57  shares        189M  cap $     55.4B  rev $   21.74B  P/S     2.55
-  2026-12-31  price    275.91  shares        188M  cap $     51.7B  rev $   21.74B  P/S     2.38
+  2026-12-31  price    273.50  shares        188M  cap $     51.3B  rev $   21.74B  P/S     2.36
 
 ==============================================================================
 LDOS
@@ -9388,7 +9386,7 @@ FLAGGED FOR:
   - share count jumps +47% in one day on 2017-03-31 with no split or corporate action to explain it
   - the share count moved +107% within six months, ending 2017-03-31, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 1.01 | 5y med 1.05 | 10y med 1.06 | Z -0.40799612967174903 | years 9.8
+P/S now 0.99 | 5y med 1.05 | 10y med 1.06 | Z -0.5035648797233064 | years 9.8
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -9507,7 +9505,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    108.24  shares        138M  cap $     14.9B  rev $   15.05B  P/S     0.99
   2024-12-31  price    144.06  shares        136M  cap $     19.6B  rev $   16.18B  P/S     1.21
   2025-12-31  price    180.40  shares        130M  cap $     23.5B  rev $   17.26B  P/S     1.36
-  2026-12-31  price    142.15  shares        126M  cap $     17.9B  rev $   17.75B  P/S     1.01
+  2026-12-31  price    140.02  shares        126M  cap $     17.6B  rev $   17.75B  P/S     0.99
 
 ==============================================================================
 LEN
@@ -9516,7 +9514,7 @@ LEN
 FLAGGED FOR:
   - the share count moved +40% within six months, ending 2018-05-31, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 0.46 | 5y med 0.92 | 10y med 0.97 | Z -3.024283975208871 | years 10.0
+P/S now 0.46 | 5y med 0.92 | 10y med 0.97 | Z -3.023333431877328 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -9626,7 +9624,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    144.28  shares        283M  cap $     40.9B  rev $   31.93B  P/S     1.28
   2024-12-31  price    132.01  shares        272M  cap $     35.9B  rev $   36.46B  P/S     0.98
   2025-12-31  price    102.80  shares        260M  cap $     26.7B  rev $   34.77B  P/S     0.77
-  2026-12-31  price     60.63  shares        241M  cap $     14.6B  rev $   31.97B  P/S     0.46
+  2026-12-31  price     60.54  shares        241M  cap $     14.6B  rev $   31.97B  P/S     0.46
 
 ==============================================================================
 LIN
@@ -9635,7 +9633,7 @@ LIN
 FLAGGED FOR:
   - the share count moved +89% within six months, ending 2019-04-01, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 6.49 | 5y med 6.28 | 10y med 5.62 | Z 0.8761251862299966 | years 9.8
+P/S now 6.40 | 5y med 6.28 | 10y med 5.62 | Z 0.8055561285383371 | years 9.8
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -9745,7 +9743,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    410.71  shares        494M  cap $    202.7B  rev $   32.45B  P/S     6.25
   2024-12-31  price    418.67  shares        482M  cap $    201.8B  rev $   33.02B  P/S     6.11
   2025-12-31  price    426.39  shares        472M  cap $    201.3B  rev $   33.50B  P/S     6.01
-  2026-12-31  price    506.27  shares        464M  cap $    235.1B  rev $   36.24B  P/S     6.49
+  2026-12-31  price    499.12  shares        464M  cap $    231.8B  rev $   36.24B  P/S     6.40
 
 ==============================================================================
 LYV
@@ -9754,7 +9752,7 @@ LYV
 FLAGGED FOR:
   - trailing revenue falls 58% around 2021-03-31, 30x this company's usual move between filings, at the exact point the source concept changes from reported-annual to Revenues
 
-P/S now 1.78 | 5y med 1.38 | 10y med 1.24 | Z 0.1597866042289192 | years 10.0
+P/S now 1.72 | 5y med 1.38 | 10y med 1.24 | Z 0.11562586888327119 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -9868,7 +9866,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     93.60  shares        244M  cap $     22.9B  rev $   21.20B  P/S     1.08
   2024-12-31  price    129.50  shares        236M  cap $     30.6B  rev $   23.29B  P/S     1.31
   2025-12-31  price    142.50  shares        232M  cap $     33.0B  rev $   24.57B  P/S     1.34
-  2026-12-31  price    193.19  shares        256M  cap $     49.5B  rev $   27.88B  P/S     1.78
+  2026-12-31  price    186.73  shares        256M  cap $     47.9B  rev $   27.88B  P/S     1.72
 
 ==============================================================================
 LITE
@@ -9877,7 +9875,7 @@ LITE
 FLAGGED FOR:
   - the share count is 30% higher than a year ago, on 2026-03-30 -- the multiples before that point are built on a different share base, so the median is not a like-for-like comparison with today
 
-P/S now 16.86 | 5y med 3.57 | 10y med 3.46 | Z 2.053396310763733 | years 10.0
+P/S now 16.45 | 5y med 3.57 | 10y med 3.46 | Z 2.0163282157855766 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -9994,7 +9992,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     52.42  shares         67M  cap $      3.5B  rev $    1.58B  P/S     2.22
   2024-12-31  price     83.95  shares         69M  cap $      5.8B  rev $    1.38B  P/S     4.20
   2025-12-31  price    368.59  shares         88M  cap $     32.4B  rev $    1.84B  P/S    17.57
-  2026-12-31  price    620.41  shares        102M  cap $     63.1B  rev $    3.74B  P/S    16.86
+  2026-12-31  price    605.44  shares        102M  cap $     61.6B  rev $    3.74B  P/S    16.45
 
 ==============================================================================
 MTB
@@ -10107,7 +10105,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    137.08  shares        167M  cap $     22.9B  rev $    1.52B  P/S    15.02
   2024-12-31  price    188.01  shares        167M  cap $     31.5B  rev $    1.48B  P/S    21.20
   2025-12-31  price    201.48  shares        159M  cap $     32.0B  rev $    1.63B  P/S    19.64
-  2026-12-31  price    189.06  shares        147M  cap $     27.9B  rev $    1.72B  P/S    16.21
+  2026-12-31  price    188.63  shares        147M  cap $     27.8B  rev $    1.72B  P/S    16.18
 
 ==============================================================================
 MPC
@@ -10116,7 +10114,7 @@ MPC
 FLAGGED FOR:
   - the share count moved +44% within six months, ending 2019-04-08, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 0.62 | 5y med 0.40 | 10y med 0.39 | Z 1.6426733847175572 | years 9.8
+P/S now 0.62 | 5y med 0.40 | 10y med 0.39 | Z 1.6689012586046794 | years 9.8
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -10238,7 +10236,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    148.36  shares        420M  cap $     62.3B  rev $  151.94B  P/S     0.41
   2024-12-31  price    139.50  shares        341M  cap $     47.6B  rev $  141.98B  P/S     0.34
   2025-12-31  price    162.63  shares        306M  cap $     49.8B  rev $  133.26B  P/S     0.37
-  2026-12-31  price    376.13  shares        288M  cap $    108.3B  rev $  174.80B  P/S     0.62
+  2026-12-31  price    379.12  shares        288M  cap $    109.2B  rev $  174.80B  P/S     0.62
 
 ==============================================================================
 MAR
@@ -10247,7 +10245,7 @@ MAR
 FLAGGED FOR:
   - the share count moved +51% within six months, ending 2017-03-31, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 3.93 | 5y med 2.97 | 10y med 2.73 | Z 1.169784103657997 | years 10.0
+P/S now 3.85 | 5y med 2.97 | 10y med 2.73 | Z 1.1007980855578323 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -10363,7 +10361,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    225.51  shares        305M  cap $     68.8B  rev $   23.54B  P/S     2.92
   2024-12-31  price    278.94  shares        285M  cap $     79.6B  rev $   24.77B  P/S     3.21
   2025-12-31  price    310.24  shares        274M  cap $     84.9B  rev $   25.93B  P/S     3.27
-  2026-12-31  price    408.38  shares        264M  cap $    107.9B  rev $   27.42B  P/S     3.93
+  2026-12-31  price    399.81  shares        264M  cap $    105.6B  rev $   27.42B  P/S     3.85
 
 ==============================================================================
 MDT
@@ -10372,7 +10370,7 @@ MDT
 FLAGGED FOR:
   - the share count moved +44% within six months, ending 2015-08-03, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 3.13 | 5y med 3.50 | 10y med 3.80 | Z -1.2937522600242068 | years 10.0
+P/S now 3.12 | 5y med 3.49 | 10y med 3.80 | Z -1.3165003962219068 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -10486,17 +10484,17 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     82.38  shares      1,333M  cap $    109.8B  rev $   31.96B  P/S     3.44
   2024-12-31  price     79.88  shares      1,292M  cap $    103.2B  rev $   33.00B  P/S     3.13
   2025-12-31  price     96.06  shares      1,288M  cap $    123.7B  rev $   34.76B  P/S     3.56
-  2026-12-31  price     92.99  shares      1,277M  cap $    118.8B  rev $   37.94B  P/S     3.13
+  2026-12-31  price     92.60  shares      1,277M  cap $    118.3B  rev $   37.94B  P/S     3.12
 
 ==============================================================================
 MAA
 ==============================================================================
 
 FLAGGED FOR:
-  - newest revenue figure was filed 246 days ago, so the denominator is stale
+  - newest revenue figure was filed 247 days ago, so the denominator is stale
   - the share count moved +157% within six months, ending 2018-07-02, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 6.32 | 5y med 8.07 | 10y med 8.21 | Z -1.4561896312082387 | years 8.6
+P/S now 6.24 | 5y med 8.06 | 10y med 8.21 | Z -1.5162544427236084 | years 8.6
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -10612,7 +10610,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    134.46  shares        117M  cap $     15.7B  rev $    2.13B  P/S     7.35
   2024-12-31  price    154.57  shares        117M  cap $     18.1B  rev $    2.18B  P/S     8.27
   2025-12-31  price    138.91  shares        117M  cap $     16.3B  rev $    2.20B  P/S     7.39
-  2026-12-31  price    119.91  shares        117M  cap $     14.0B  rev $    2.21B  P/S     6.32
+  2026-12-31  price    118.41  shares        117M  cap $     13.8B  rev $    2.21B  P/S     6.24
 
 ==============================================================================
 MRNA
@@ -10620,9 +10618,9 @@ MRNA
 
 FLAGGED FOR:
   - trailing revenue jumps 132% around 2020-09-30, 5x this company's usual move between filings, at the exact point the source concept changes from mixed to Revenues
-  - newest revenue figure was filed 309 days ago, so the denominator is stale
+  - newest revenue figure was filed 310 days ago, so the denominator is stale
 
-P/S now 57.48 | 5y med 3.56 | 10y med 6.80 | Z 0.7339006644740012 | years 7.4
+P/S now 56.41 | 5y med 3.56 | 10y med 6.80 | Z 0.7232189423485815 | years 7.4
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -10733,7 +10731,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     99.45  shares        382M  cap $     38.0B  rev $    9.12B  P/S     4.17
   2024-12-31  price     41.58  shares        384M  cap $     16.0B  rev $    6.85B  P/S     2.33
   2025-12-31  price     29.49  shares        389M  cap $     11.5B  rev $    3.24B  P/S     3.54
-  2026-12-31  price    259.88  shares        430M  cap $    111.7B  rev $    1.94B  P/S    57.48
+  2026-12-31  price    255.01  shares        430M  cap $    109.7B  rev $    1.94B  P/S    56.41
 
 ==============================================================================
 NEM
@@ -10742,7 +10740,7 @@ NEM
 FLAGGED FOR:
   - the share count moved +54% within six months, ending 2019-10-07, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 4.21 | 5y med 3.56 | 10y med 3.79 | Z 0.5685720413176314 | years 9.8
+P/S now 4.26 | 5y med 3.56 | 10y med 3.79 | Z 0.6149748354045226 | years 9.8
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -10860,16 +10858,16 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     41.39  shares        796M  cap $     32.9B  rev $   11.05B  P/S     2.98
   2024-12-31  price     37.22  shares      1,148M  cap $     42.7B  rev $   16.99B  P/S     2.52
   2025-12-31  price     99.85  shares      1,108M  cap $    110.6B  rev $   21.50B  P/S     5.15
-  2026-12-31  price    104.77  shares      1,069M  cap $    112.0B  rev $   26.61B  P/S     4.21
+  2026-12-31  price    105.95  shares      1,069M  cap $    113.3B  rev $   26.61B  P/S     4.26
 
 ==============================================================================
 NEE
 ==============================================================================
 
 FLAGGED FOR:
-  - newest revenue figure was filed 253 days ago, so the denominator is stale
+  - newest revenue figure was filed 254 days ago, so the denominator is stale
 
-P/S now 6.69 | 5y med 6.64 | 10y med 6.46 | Z 0.2165027070634916 | years 9.7
+P/S now 6.62 | 5y med 6.64 | 10y med 6.46 | Z 0.16974638443322254 | years 9.7
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -10984,7 +10982,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     60.74  shares      2,036M  cap $    123.7B  rev $   24.80B  P/S     4.99
   2024-12-31  price     71.69  shares      2,059M  cap $    147.6B  rev $   23.70B  P/S     6.23
   2025-12-31  price     80.28  shares      2,071M  cap $    166.2B  rev $   25.10B  P/S     6.62
-  2026-12-31  price     83.12  shares      2,092M  cap $    173.9B  rev $   26.00B  P/S     6.69
+  2026-12-31  price     82.25  shares      2,092M  cap $    172.1B  rev $   26.00B  P/S     6.62
 
 ==============================================================================
 NCLH
@@ -10994,7 +10992,7 @@ FLAGGED FOR:
   - trailing revenue falls 97% around 2021-03-31, 105x this company's usual move between filings, at the exact point the source concept changes from reported-annual to RevenueFromContractWithCustomerIncludingAssessedTax
   - the share count moved +45% within six months, ending 2021-09-30, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 0.82 | 5y med 1.12 | 10y med 1.75 | Z -0.7088064577476773 | years 10.0
+P/S now 0.78 | 5y med 1.12 | 10y med 1.75 | Z -0.7440320127184133 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -11105,7 +11103,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     20.04  shares        512M  cap $     10.3B  rev $    8.08B  P/S     1.27
   2024-12-31  price     25.73  shares        515M  cap $     13.3B  rev $    9.36B  P/S     1.42
   2025-12-31  price     22.32  shares        478M  cap $     10.7B  rev $    9.69B  P/S     1.10
-  2026-12-31  price     17.97  shares        464M  cap $      8.3B  rev $   10.16B  P/S     0.82
+  2026-12-31  price     17.06  shares        464M  cap $      7.9B  rev $   10.16B  P/S     0.78
 
 ==============================================================================
 NXPI
@@ -11114,7 +11112,7 @@ NXPI
 FLAGGED FOR:
   - the share count moved +39% within six months, ending 2017-01-03, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 4.90 | 5y med 4.38 | 10y med 4.36 | Z 0.545693988804788 | years 9.8
+P/S now 4.82 | 5y med 4.38 | 10y med 4.36 | Z 0.4587795099965473 | years 9.8
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -11232,7 +11230,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    229.68  shares        262M  cap $     60.1B  rev $   13.17B  P/S     4.56
   2024-12-31  price    207.85  shares        258M  cap $     53.6B  rev $   12.93B  P/S     4.15
   2025-12-31  price    217.06  shares        254M  cap $     55.2B  rev $   12.04B  P/S     4.58
-  2026-12-31  price    266.30  shares        254M  cap $     67.6B  rev $   13.80B  P/S     4.90
+  2026-12-31  price    261.78  shares        254M  cap $     66.5B  rev $   13.80B  P/S     4.82
 
 ==============================================================================
 OMC
@@ -11241,7 +11239,7 @@ OMC
 FLAGGED FOR:
   - the share count is 45% higher than a year ago, on 2026-04-08 -- the multiples before that point are built on a different share base, so the median is not a like-for-like comparison with today
 
-P/S now 1.05 | 5y med 1.12 | 10y med 1.13 | Z -0.33304381917119297 | years 10.0
+P/S now 1.03 | 5y med 1.12 | 10y med 1.13 | Z -0.4734112527239109 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -11346,7 +11344,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     86.51  shares        202M  cap $     17.5B  rev $   14.50B  P/S     1.21
   2024-12-31  price     86.04  shares        199M  cap $     17.1B  rev $   15.43B  P/S     1.11
   2025-12-31  price     80.75  shares        205M  cap $     16.5B  rev $   16.07B  P/S     1.03
-  2026-12-31  price     91.58  shares        285M  cap $     26.1B  rev $   24.76B  P/S     1.05
+  2026-12-31  price     89.82  shares        285M  cap $     25.6B  rev $   24.76B  P/S     1.03
 
 ==============================================================================
 OKE
@@ -11356,7 +11354,7 @@ FLAGGED FOR:
   - share count jumps +37% in one day on 2018-04-02 with no split or corporate action to explain it
   - the share count moved +93% within six months, ending 2018-04-02, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 1.39 | 5y med 1.62 | 10y med 1.84 | Z -0.9070348741164186 | years 10.0
+P/S now 1.36 | 5y med 1.62 | 10y med 1.84 | Z -0.9765233310946204 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -11477,7 +11475,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     70.22  shares        458M  cap $     32.2B  rev $   17.47B  P/S     1.84
   2024-12-31  price    100.40  shares        586M  cap $     58.9B  rev $   19.93B  P/S     2.95
   2025-12-31  price     73.50  shares        626M  cap $     46.0B  rev $   31.56B  P/S     1.46
-  2026-12-31  price     94.90  shares        633M  cap $     60.0B  rev $   43.19B  P/S     1.39
+  2026-12-31  price     92.98  shares        633M  cap $     58.8B  rev $   43.19B  P/S     1.36
 
 ==============================================================================
 PCAR
@@ -11486,7 +11484,7 @@ PCAR
 FLAGGED FOR:
   - the share count moved +50% within six months, ending 2023-01-03, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 1.92 | 5y med 1.57 | 10y med 1.39 | Z 1.2919662782250352 | years 10.0
+P/S now 1.91 | 5y med 1.57 | 10y med 1.40 | Z 1.2522201786225917 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -11602,7 +11600,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     97.65  shares        525M  cap $     51.3B  rev $   34.18B  P/S     1.50
   2024-12-31  price    104.02  shares        527M  cap $     54.8B  rev $   34.83B  P/S     1.57
   2025-12-31  price    109.51  shares        527M  cap $     57.7B  rev $   29.53B  P/S     1.95
-  2026-12-31  price    106.04  shares        528M  cap $     56.0B  rev $   29.08B  P/S     1.92
+  2026-12-31  price    105.04  shares        528M  cap $     55.4B  rev $   29.08B  P/S     1.91
 
 ==============================================================================
 PLTR
@@ -11611,7 +11609,7 @@ PLTR
 FLAGGED FOR:
   - the share count moved +109% within six months, ending 2021-06-30, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 75.19 | 5y med 26.89 | 10y med 29.30 | Z 0.9242870563166328 | years 5.4
+P/S now 74.35 | 5y med 26.98 | 10y med 29.38 | Z 0.9110356931836556 | years 5.4
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -11718,7 +11716,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     17.17  shares      2,326M  cap $     39.9B  rev $    2.13B  P/S    18.79
   2024-12-31  price     75.63  shares      2,451M  cap $    185.4B  rev $    2.65B  P/S    70.04
   2025-12-31  price    177.75  shares      2,565M  cap $    456.0B  rev $    3.90B  P/S   117.03
-  2026-12-31  price    212.92  shares      2,574M  cap $    548.0B  rev $    7.29B  P/S    75.19
+  2026-12-31  price    210.54  shares      2,574M  cap $    541.9B  rev $    7.29B  P/S    74.35
 
 ==============================================================================
 PANW
@@ -11727,7 +11725,7 @@ PANW
 FLAGGED FOR:
   - the share count moved +250% within six months, ending 2023-05-01, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 35.19 | 5y med 13.83 | 10y med 3.36 | Z 2.077896523853593 | years 10.0
+P/S now 34.61 | 5y med 13.84 | 10y med 3.36 | Z 2.057019058228725 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -11848,16 +11846,16 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    147.44  shares        700M  cap $    103.1B  rev $    7.21B  P/S    14.31
   2024-12-31  price    181.96  shares        709M  cap $    129.0B  rev $    8.29B  P/S    15.57
   2025-12-31  price    184.20  shares        709M  cap $    130.6B  rev $    9.56B  P/S    13.67
-  2026-12-31  price    522.92  shares        838M  cap $    438.2B  rev $   12.45B  P/S    35.19
+  2026-12-31  price    514.17  shares        838M  cap $    430.9B  rev $   12.45B  P/S    34.61
 
 ==============================================================================
 PPL
 ==============================================================================
 
 FLAGGED FOR:
-  - newest revenue figure was filed 238 days ago, so the denominator is stale
+  - newest revenue figure was filed 239 days ago, so the denominator is stale
 
-P/S now 2.65 | 5y med 2.92 | 10y med 3.00 | Z -0.858784026627117 | years 9.8
+P/S now 2.63 | 5y med 2.92 | 10y med 3.00 | Z -0.9095897440352867 | years 9.8
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -11978,16 +11976,16 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     27.10  shares        738M  cap $     20.0B  rev $    8.52B  P/S     2.35
   2024-12-31  price     32.46  shares        740M  cap $     24.0B  rev $    8.24B  P/S     2.92
   2025-12-31  price     35.02  shares        743M  cap $     26.0B  rev $    9.01B  P/S     2.89
-  2026-12-31  price     32.90  shares        757M  cap $     24.9B  rev $    9.41B  P/S     2.65
+  2026-12-31  price     32.63  shares        757M  cap $     24.7B  rev $    9.41B  P/S     2.63
 
 ==============================================================================
 PLD
 ==============================================================================
 
 FLAGGED FOR:
-  - newest revenue figure was filed 246 days ago, so the denominator is stale
+  - newest revenue figure was filed 247 days ago, so the denominator is stale
 
-P/S now 13.87 | 5y med 15.13 | 10y med 15.38 | Z -0.6637289124357618 | years 9.8
+P/S now 13.68 | 5y med 15.13 | 10y med 15.38 | Z -0.7301301642972076 | years 9.7
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -12103,7 +12101,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    133.30  shares        952M  cap $    126.9B  rev $    7.89B  P/S    16.09
   2024-12-31  price    105.70  shares        954M  cap $    100.8B  rev $    7.89B  P/S    12.77
   2025-12-31  price    127.66  shares        957M  cap $    122.1B  rev $    8.74B  P/S    13.98
-  2026-12-31  price    129.58  shares        958M  cap $    124.1B  rev $    8.95B  P/S    13.87
+  2026-12-31  price    127.84  shares        958M  cap $    122.4B  rev $    8.95B  P/S    13.68
 
 ==============================================================================
 PRU
@@ -12112,7 +12110,7 @@ PRU
 FLAGGED FOR:
   - trailing revenue jumps 68% around 2012-12-31, 16x this company's usual move between filings, at the exact point the source concept changes from Revenues to reported-annual
 
-P/S now 0.63 | 5y med 0.62 | 10y med 0.63 | Z 0.04620846133026044 | years 10.0
+P/S now 0.63 | 5y med 0.62 | 10y med 0.63 | Z 0.013199705011373393 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -12230,7 +12228,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    103.71  shares        366M  cap $     37.9B  rev $   52.33B  P/S     0.72
   2024-12-31  price    118.53  shares        359M  cap $     42.6B  rev $   72.97B  P/S     0.58
   2025-12-31  price    112.88  shares        354M  cap $     39.9B  rev $   57.61B  P/S     0.69
-  2026-12-31  price    111.02  shares        348M  cap $     38.6B  rev $   61.33B  P/S     0.63
+  2026-12-31  price    110.32  shares        348M  cap $     38.4B  rev $   61.33B  P/S     0.63
 
 ==============================================================================
 Q
@@ -12316,7 +12314,7 @@ CORPORATE ACTIONS: []
 
 P/S SERIES, YEARLY SAMPLE
   2025-12-31  price     81.65  shares        210M  cap $     17.1B  rev $    4.33B  P/S     3.95
-  2026-12-31  price    107.20  shares        210M  cap $     22.5B  rev $    5.49B  P/S     4.10
+  2026-12-31  price    105.47  shares        210M  cap $     22.2B  rev $    5.49B  P/S     4.04
 
 ==============================================================================
 RDDT
@@ -12414,7 +12412,7 @@ CORPORATE ACTIONS: []
 P/S SERIES, YEARLY SAMPLE
   2024-12-31  price    163.44  shares        145M  cap $     23.8B  rev $    0.67B  P/S    35.66
   2025-12-31  price    229.87  shares        202M  cap $     46.5B  rev $    1.90B  P/S    24.39
-  2026-12-31  price    107.59  shares        202M  cap $     21.8B  rev $    3.09B  P/S     7.04
+  2026-12-31  price    104.87  shares        202M  cap $     21.2B  rev $    3.09B  P/S     6.86
 
 ==============================================================================
 O
@@ -12423,7 +12421,7 @@ O
 FLAGGED FOR:
   - the share count moved +59% within six months, ending 2022-03-31, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 8.98 | 5y med 10.22 | 10y med 12.34 | Z -1.5784185823882662 | years 10.0
+P/S now 8.79 | 5y med 10.21 | 10y med 12.34 | Z -1.6856110710865688 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -12539,15 +12537,15 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     57.42  shares        710M  cap $     40.7B  rev $    3.89B  P/S    10.47
   2024-12-31  price     53.41  shares        864M  cap $     46.1B  rev $    5.01B  P/S     9.21
   2025-12-31  price     56.37  shares        908M  cap $     51.2B  rev $    5.60B  P/S     9.14
-  2026-12-31  price     58.91  shares        946M  cap $     55.7B  rev $    6.21B  P/S     8.98
+  2026-12-31  price     57.68  shares        946M  cap $     54.6B  rev $    6.21B  P/S     8.79
 
 ==============================================================================
 REG
 ==============================================================================
 
 FLAGGED FOR:
-  - newest revenue figure was filed 242 days ago, so the denominator is stale
-  - 2 of the months in the window are valued on a revenue figure that was already up to 240 days old, and there is not enough history left to measure without them, so the median rests on them
+  - newest revenue figure was filed 243 days ago, so the denominator is stale
+  - 2 of the months in the window are valued on a revenue figure that was already up to 241 days old, and there is not enough history left to measure without them, so the median rests on them
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
                                                           15     16     17     18     19     20     21     22     23     24     25   facts
@@ -12654,7 +12652,7 @@ CORPORATE ACTIONS: []
 P/S SERIES, YEARLY SAMPLE
   2024-12-31  price     73.93  shares        181M  cap $     13.4B  rev $    1.44B  P/S     9.30
   2025-12-31  price     69.03  shares        183M  cap $     12.6B  rev $    1.52B  P/S     8.30
-  2026-12-31  price     72.67  shares        183M  cap $     13.3B  rev $    1.59B  P/S     8.39
+  2026-12-31  price     71.90  shares        183M  cap $     13.2B  rev $    1.59B  P/S     8.31
 
 ==============================================================================
 HOOD
@@ -12664,7 +12662,7 @@ FLAGGED FOR:
   - share count jumps +76% in one day on 2022-03-31 with no split or corporate action to explain it
   - the share count moved +274% within six months, ending 2022-03-31, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 12.63 | 5y med 9.71 | 10y med 9.72 | Z 0.2710899926119418 | years 5.4
+P/S now 12.57 | 5y med 9.72 | 10y med 9.73 | Z 0.2633051258464749 | years 5.4
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -12765,7 +12763,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     12.74  shares        899M  cap $     11.5B  rev $    1.77B  P/S     6.46
   2024-12-31  price     37.26  shares        906M  cap $     33.8B  rev $    2.41B  P/S    14.02
   2025-12-31  price    113.10  shares        919M  cap $    103.9B  rev $    4.20B  P/S    24.72
-  2026-12-31  price     70.28  shares        913M  cap $     64.2B  rev $    5.08B  P/S    12.63
+  2026-12-31  price     69.96  shares        913M  cap $     63.9B  rev $    5.08B  P/S    12.57
 
 ==============================================================================
 RKT
@@ -12774,7 +12772,7 @@ RKT
 FLAGGED FOR:
   - the share count is 35% higher than a year ago, on 2021-06-30 -- the multiples before that point are built on a different share base, so the median is not a like-for-like comparison with today
 
-P/S now 3.63 | 5y med 4.81 | 10y med 4.36 | Z 0.11637569355856342 | years 5.8
+P/S now 3.57 | 5y med 4.81 | 10y med 4.36 | Z 0.09864595572975855 | years 5.8
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -12877,14 +12875,14 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     14.48  shares      1,984M  cap $     28.7B  rev $    3.59B  P/S     8.01
   2024-12-31  price     11.26  shares      2,003M  cap $     22.6B  rev $    4.02B  P/S     5.60
   2025-12-31  price     19.36  shares      1,322M  cap $     25.6B  rev $    6.02B  P/S     4.26
-  2026-12-31  price     14.61  shares      2,845M  cap $     41.6B  rev $   11.46B  P/S     3.63
+  2026-12-31  price     14.38  shares      2,845M  cap $     40.9B  rev $   11.46B  P/S     3.57
 
 ==============================================================================
 ROIV
 ==============================================================================
 
 FLAGGED FOR:
-  - newest revenue figure was filed 329 days ago, so the denominator is stale
+  - newest revenue figure was filed 330 days ago, so the denominator is stale
   - 11 of the months in the window are valued on a revenue figure that was already up to 358 days old, and there is not enough history left to measure without them, so the median rests on them
   - revenue comes out at $13m, too small for an index constituent; the chosen concept is a fragment of total revenue rather than the total
 
@@ -12982,7 +12980,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     11.23  shares        770M  cap $      8.6B  rev $    0.07B  P/S   117.84
   2024-12-31  price     11.83  shares        731M  cap $      8.7B  rev $    0.12B  P/S    69.33
   2025-12-31  price     21.70  shares        697M  cap $     15.1B  rev $    0.02B  P/S   743.86
-  2026-12-31  price     42.63  shares        723M  cap $     30.8B  rev $    0.01B  P/S  2314.87
+  2026-12-31  price     42.75  shares        723M  cap $     30.9B  rev $    0.01B  P/S  2321.38
 
 ==============================================================================
 ROL
@@ -12991,7 +12989,7 @@ ROL
 FLAGGED FOR:
   - the share count moved +50% within six months, ending 2020-09-30, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 4.67 | 5y med 7.10 | 10y med 6.98 | Z -2.058813627544208 | years 10.0
+P/S now 4.62 | 5y med 7.10 | 10y med 6.98 | Z -2.123586850942917 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -13106,7 +13104,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     43.67  shares        492M  cap $     21.5B  rev $    2.98B  P/S     7.21
   2024-12-31  price     46.35  shares        484M  cap $     22.4B  rev $    3.31B  P/S     6.78
   2025-12-31  price     60.02  shares        484M  cap $     29.1B  rev $    3.68B  P/S     7.90
-  2026-12-31  price     38.77  shares        481M  cap $     18.6B  rev $    3.99B  P/S     4.67
+  2026-12-31  price     38.30  shares        481M  cap $     18.4B  rev $    3.99B  P/S     4.62
 
 ==============================================================================
 RCL
@@ -13115,7 +13113,7 @@ RCL
 FLAGGED FOR:
   - trailing revenue falls 90% around 2021-03-31, 101x this company's usual move between filings, at the exact point the source concept changes from reported-annual to RevenueFromContractWithCustomerExcludingAssessedTax
 
-P/S now 4.31 | 5y med 3.65 | 10y med 2.88 | Z 0.07228012222684707 | years 10.0
+P/S now 4.18 | 5y med 3.65 | 10y med 2.88 | Z 0.04171451607966329 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -13230,7 +13228,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    129.49  shares        284M  cap $     36.8B  rev $   13.17B  P/S     2.79
   2024-12-31  price    230.69  shares        279M  cap $     64.4B  rev $   16.05B  P/S     4.01
   2025-12-31  price    278.92  shares        274M  cap $     76.4B  rev $   17.44B  P/S     4.38
-  2026-12-31  price    306.89  shares        269M  cap $     82.6B  rev $   19.13B  P/S     4.31
+  2026-12-31  price    297.06  shares        269M  cap $     79.9B  rev $   19.13B  P/S     4.18
 
 ==============================================================================
 SPGI
@@ -13239,7 +13237,7 @@ SPGI
 FLAGGED FOR:
   - the share count moved +40% within six months, ending 2022-06-30, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 8.05 | 5y med 10.18 | 10y med 9.73 | Z -0.5824304302506682 | years 10.0
+P/S now 8.00 | 5y med 10.18 | 10y med 9.73 | Z -0.6128731715406082 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -13359,7 +13357,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    416.76  shares        320M  cap $    133.3B  rev $   12.28B  P/S    10.86
   2024-12-31  price    471.17  shares        312M  cap $    147.0B  rev $   13.77B  P/S    10.67
   2025-12-31  price    494.41  shares        305M  cap $    150.8B  rev $   13.77B  P/S    10.96
-  2026-12-31  price    469.74  shares        295M  cap $    138.5B  rev $   17.21B  P/S     8.05
+  2026-12-31  price    466.76  shares        295M  cap $    137.6B  rev $   17.21B  P/S     8.00
 
 ==============================================================================
 SNDK
@@ -13451,16 +13449,16 @@ CORPORATE ACTIONS: []
 
 P/S SERIES, YEARLY SAMPLE
   2025-12-31  price    237.38  shares      1,192M  cap $    283.0B  rev $    7.78B  P/S    36.37
-  2026-12-31  price     85.55  shares      1,232M  cap $    105.4B  rev $   28.97B  P/S     3.64
+  2026-12-31  price     83.77  shares      1,232M  cap $    103.2B  rev $   28.97B  P/S     3.56
 
 ==============================================================================
 SRE
 ==============================================================================
 
 FLAGGED FOR:
-  - newest revenue figure was filed 239 days ago, so the denominator is stale
+  - newest revenue figure was filed 240 days ago, so the denominator is stale
 
-P/S now 4.20 | 5y med 4.10 | 10y med 3.74 | Z 0.7678837380205329 | years 9.8
+P/S now 4.12 | 5y med 4.10 | 10y med 3.74 | Z 0.6702214851189918 | years 9.8
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -13581,7 +13579,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     74.73  shares        632M  cap $     47.3B  rev $   15.57B  P/S     3.04
   2024-12-31  price     87.72  shares        638M  cap $     56.0B  rev $   11.92B  P/S     4.69
   2025-12-31  price     88.29  shares        654M  cap $     57.7B  rev $   12.21B  P/S     4.73
-  2026-12-31  price     77.88  shares        655M  cap $     51.0B  rev $   12.16B  P/S     4.20
+  2026-12-31  price     76.54  shares        655M  cap $     50.2B  rev $   12.16B  P/S     4.12
 
 ==============================================================================
 SN
@@ -13672,7 +13670,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     51.17  shares        139M  cap $      7.1B  rev $    3.72B  P/S     1.91
   2024-12-31  price     97.36  shares        141M  cap $     13.7B  rev $    4.25B  P/S     3.23
   2025-12-31  price    111.90  shares        142M  cap $     15.9B  rev $    5.53B  P/S     2.88
-  2026-12-31  price    244.33  shares        142M  cap $     34.6B  rev $    7.26B  P/S     4.77
+  2026-12-31  price    239.71  shares        142M  cap $     34.0B  rev $    7.26B  P/S     4.68
 
 ==============================================================================
 SKYD
@@ -13750,7 +13748,7 @@ CORPORATE ACTIONS: [('2025-09-30', 0.654)]
 P/S SERIES, YEARLY SAMPLE
   2024-12-31  price     10.46  shares        664M  cap $      6.9B  rev $   29.65B  P/S     0.23
   2025-12-31  price     13.40  shares      1,102M  cap $     14.8B  rev $   29.21B  P/S     0.51
-  2026-12-31  price      8.13  shares      1,125M  cap $      9.1B  rev $   29.43B  P/S     0.31
+  2026-12-31  price      8.03  shares      1,125M  cap $      9.0B  rev $   29.43B  P/S     0.31
 
 ==============================================================================
 SW
@@ -13848,7 +13846,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     40.81  shares        259M  cap $     10.6B  rev $   13.51B  P/S     0.78
   2024-12-31  price     53.86  shares        389M  cap $     21.0B  rev $   12.09B  P/S     1.73
   2025-12-31  price     38.67  shares        526M  cap $     20.3B  rev $   31.14B  P/S     0.65
-  2026-12-31  price     38.46  shares        528M  cap $     20.3B  rev $   31.48B  P/S     0.64
+  2026-12-31  price     37.43  shares        528M  cap $     19.8B  rev $   31.48B  P/S     0.63
 
 ==============================================================================
 SOLV
@@ -13939,16 +13937,16 @@ CORPORATE ACTIONS: []
 P/S SERIES, YEARLY SAMPLE
   2024-12-31  price     66.06  shares        174M  cap $     11.5B  rev $    8.13B  P/S     1.41
   2025-12-31  price     79.24  shares        175M  cap $     13.9B  rev $    8.40B  P/S     1.65
-  2026-12-31  price     88.21  shares        174M  cap $     15.3B  rev $    8.16B  P/S     1.88
+  2026-12-31  price     88.35  shares        174M  cap $     15.3B  rev $    8.16B  P/S     1.88
 
 ==============================================================================
 SO
 ==============================================================================
 
 FLAGGED FOR:
-  - newest revenue figure was filed 246 days ago, so the denominator is stale
+  - newest revenue figure was filed 247 days ago, so the denominator is stale
 
-P/S now 3.58 | 5y med 3.42 | 10y med 2.99 | Z 1.0842561454811788 | years 9.8
+P/S now 3.55 | 5y med 3.42 | 10y med 2.99 | Z 1.0496448695051657 | years 9.8
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -14066,7 +14064,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     70.12  shares      1,099M  cap $     77.1B  rev $   25.22B  P/S     3.06
   2024-12-31  price     82.32  shares      1,102M  cap $     90.7B  rev $   26.45B  P/S     3.43
   2025-12-31  price     87.20  shares      1,109M  cap $     96.7B  rev $   28.40B  P/S     3.41
-  2026-12-31  price     93.27  shares      1,128M  cap $    105.2B  rev $   29.40B  P/S     3.58
+  2026-12-31  price     92.63  shares      1,128M  cap $    104.5B  rev $   29.40B  P/S     3.55
 
 ==============================================================================
 TMUS
@@ -14075,7 +14073,7 @@ TMUS
 FLAGGED FOR:
   - the share count moved +45% within six months, ending 2020-09-30, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 1.94 | 5y med 2.35 | 10y med 2.13 | Z -0.15429878383038925 | years 10.0
+P/S now 1.95 | 5y med 2.35 | 10y med 2.13 | Z -0.140273034917159 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -14195,7 +14193,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    160.33  shares      1,198M  cap $    192.1B  rev $   78.35B  P/S     2.45
   2024-12-31  price    220.73  shares      1,173M  cap $    259.0B  rev $   80.01B  P/S     3.24
   2025-12-31  price    203.04  shares      1,131M  cap $    229.7B  rev $   85.85B  P/S     2.68
-  2026-12-31  price    168.08  shares      1,085M  cap $    182.4B  rev $   93.82B  P/S     1.94
+  2026-12-31  price    168.82  shares      1,085M  cap $    183.3B  rev $   93.82B  P/S     1.95
 
 ==============================================================================
 TTWO
@@ -14204,7 +14202,7 @@ TTWO
 FLAGGED FOR:
   - the share count moved +46% within six months, ending 2023-01-03, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 6.01 | 5y med 5.36 | 10y med 5.54 | Z 0.4293192586481546 | years 10.0
+P/S now 5.98 | 5y med 5.36 | 10y med 5.54 | Z 0.40734471420125384 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -14322,7 +14320,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    160.95  shares        170M  cap $     27.4B  rev $    5.44B  P/S     5.03
   2024-12-31  price    184.08  shares        176M  cap $     32.5B  rev $    5.46B  P/S     5.95
   2025-12-31  price    256.03  shares        185M  cap $     47.4B  rev $    6.22B  P/S     7.62
-  2026-12-31  price    205.78  shares        187M  cap $     38.5B  rev $    6.41B  P/S     6.01
+  2026-12-31  price    204.85  shares        187M  cap $     38.3B  rev $    6.41B  P/S     5.98
 
 ==============================================================================
 TRGP
@@ -14331,7 +14329,7 @@ TRGP
 FLAGGED FOR:
   - the share count moved +40% within six months, ending 2017-10-02, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 3.77 | 5y med 1.79 | 10y med 1.07 | Z 1.8409777232654871 | years 9.8
+P/S now 3.69 | 5y med 1.80 | 10y med 1.07 | Z 1.8000144953501707 | years 9.8
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -14447,7 +14445,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     86.87  shares        226M  cap $     19.7B  rev $   16.38B  P/S     1.20
   2024-12-31  price    178.50  shares        221M  cap $     39.5B  rev $   16.22B  P/S     2.44
   2025-12-31  price    184.50  shares        217M  cap $     40.0B  rev $   17.38B  P/S     2.30
-  2026-12-31  price    318.68  shares        215M  cap $     68.6B  rev $   18.19B  P/S     3.77
+  2026-12-31  price    311.31  shares        215M  cap $     67.1B  rev $   18.19B  P/S     3.69
 
 ==============================================================================
 TKO
@@ -14550,16 +14548,16 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     81.58  shares         90M  cap $      7.3B  rev $    1.14B  P/S     6.41
   2024-12-31  price    142.11  shares        172M  cap $     24.4B  rev $    6.12B  P/S     3.99
   2025-12-31  price    209.00  shares        194M  cap $     40.5B  rev $    4.63B  P/S     8.77
-  2026-12-31  price    224.36  shares        192M  cap $     43.1B  rev $    5.54B  P/S     7.79
+  2026-12-31  price    220.12  shares        192M  cap $     42.3B  rev $    5.54B  P/S     7.64
 
 ==============================================================================
 TFC
 ==============================================================================
 
 FLAGGED FOR:
-  - newest revenue figure was filed 3168 days ago, so the denominator is stale
-  - 108 of the months in the window are valued on a revenue figure that was already up to 3166 days old, and there is not enough history left to measure without them, so the median rests on them
-  - a P/S of 356 is not a valuation, it is a broken denominator
+  - newest revenue figure was filed 3169 days ago, so the denominator is stale
+  - 108 of the months in the window are valued on a revenue figure that was already up to 3167 days old, and there is not enough history left to measure without them, so the median rests on them
+  - a P/S of 353 is not a valuation, it is a broken denominator
   - the share count moved +75% within six months, ending 2020-03-31, which no split explains -- the multiples either side of it are measuring different companies
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -14673,7 +14671,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     36.92  shares      1,341M  cap $     49.5B  rev $    0.15B  P/S   336.69
   2024-12-31  price     43.38  shares      1,331M  cap $     57.7B  rev $    0.15B  P/S   392.81
   2025-12-31  price     49.21  shares      1,303M  cap $     64.1B  rev $    0.15B  P/S   436.09
-  2026-12-31  price     42.04  shares      1,244M  cap $     52.3B  rev $    0.15B  P/S   355.74
+  2026-12-31  price     41.76  shares      1,244M  cap $     51.9B  rev $    0.15B  P/S   353.37
 
 ==============================================================================
 TWLO
@@ -14682,7 +14680,7 @@ TWLO
 FLAGGED FOR:
   - the share count moved +35% within six months, ending 2020-06-30, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 4.91 | 5y med 3.76 | 10y med 7.28 | Z -0.559396190172975 | years 9.6
+P/S now 4.84 | 5y med 3.76 | 10y med 7.28 | Z -0.5772010062188893 | years 9.6
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -14796,7 +14794,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     75.87  shares        184M  cap $     13.9B  rev $    4.10B  P/S     3.40
   2024-12-31  price    108.08  shares        166M  cap $     17.9B  rev $    4.34B  P/S     4.13
   2025-12-31  price    142.24  shares        160M  cap $     22.7B  rev $    4.90B  P/S     4.64
-  2026-12-31  price    177.04  shares        162M  cap $     28.6B  rev $    5.83B  P/S     4.91
+  2026-12-31  price    174.38  shares        162M  cap $     28.2B  rev $    5.83B  P/S     4.84
 
 ==============================================================================
 UBER
@@ -14805,7 +14803,7 @@ UBER
 FLAGGED FOR:
   - the share count moved +275% within six months, ending 2019-09-30, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 2.12 | 5y med 3.17 | 10y med 3.67 | Z -1.3096665405337138 | years 6.8
+P/S now 2.12 | 5y med 3.16 | 10y med 3.67 | Z -1.304605436671864 | years 6.8
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -14912,16 +14910,16 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     61.57  shares      2,108M  cap $    129.8B  rev $   35.95B  P/S     3.61
   2024-12-31  price     60.32  shares      2,151M  cap $    129.7B  rev $   41.95B  P/S     3.09
   2025-12-31  price     81.71  shares      2,120M  cap $    173.2B  rev $   49.61B  P/S     3.49
-  2026-12-31  price     58.27  shares      2,057M  cap $    119.9B  rev $   56.53B  P/S     2.12
+  2026-12-31  price     58.37  shares      2,057M  cap $    120.1B  rev $   56.53B  P/S     2.12
 
 ==============================================================================
 URI
 ==============================================================================
 
 FLAGGED FOR:
-  - newest revenue figure was filed 254 days ago, so the denominator is stale
+  - newest revenue figure was filed 255 days ago, so the denominator is stale
 
-P/S now 4.29 | 5y med 2.91 | 10y med 2.28 | Z 1.7283533617218523 | years 9.7
+P/S now 4.17 | 5y med 2.92 | 10y med 2.28 | Z 1.6593271577912283 | years 9.7
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -15040,7 +15038,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    573.42  shares         69M  cap $     39.5B  rev $   13.90B  P/S     2.84
   2024-12-31  price    704.44  shares         67M  cap $     46.9B  rev $   14.98B  P/S     3.13
   2025-12-31  price    809.32  shares         65M  cap $     52.3B  rev $   15.99B  P/S     3.27
-  2026-12-31  price   1120.10  shares         63M  cap $     70.2B  rev $   16.36B  P/S     4.29
+  2026-12-31  price   1090.22  shares         63M  cap $     68.3B  rev $   16.36B  P/S     4.17
 
 ==============================================================================
 VLTO
@@ -15136,7 +15134,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     82.26  shares        246M  cap $     20.3B  rev $    4.87B  P/S     4.16
   2024-12-31  price    101.85  shares        250M  cap $     25.4B  rev $    5.14B  P/S     4.95
   2025-12-31  price     99.78  shares        250M  cap $     25.0B  rev $    5.45B  P/S     4.58
-  2026-12-31  price    117.25  shares        247M  cap $     28.9B  rev $    5.80B  P/S     4.99
+  2026-12-31  price    115.96  shares        247M  cap $     28.6B  rev $    5.80B  P/S     4.93
 
 ==============================================================================
 VRT
@@ -15145,7 +15143,7 @@ VRT
 FLAGGED FOR:
   - the share count moved +43% within six months, ending 2020-12-31, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 5.41 | 5y med 4.31 | 10y med 2.01 | Z 0.917036418094531 | years 7.8
+P/S now 5.27 | 5y med 4.33 | 10y med 2.01 | Z 0.8893957322175591 | years 7.8
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -15250,7 +15248,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     48.03  shares        388M  cap $     18.6B  rev $    6.65B  P/S     2.80
   2024-12-31  price    113.61  shares        386M  cap $     43.9B  rev $    7.53B  P/S     5.83
   2025-12-31  price    162.01  shares        391M  cap $     63.3B  rev $    9.70B  P/S     6.53
-  2026-12-31  price    180.58  shares        393M  cap $     70.9B  rev $   13.12B  P/S     5.41
+  2026-12-31  price    176.13  shares        393M  cap $     69.2B  rev $   13.12B  P/S     5.27
 
 ==============================================================================
 VTRS
@@ -15259,7 +15257,7 @@ VTRS
 FLAGGED FOR:
   - trailing revenue falls 77% around 2020-03-31, 74x this company's usual move between filings, at the exact point the source concept changes from reported-annual to RevenueFromContractWithCustomerExcludingAssessedTax
 
-P/S now 1.51 | 5y med 0.86 | 10y med 0.92 | Z 0.9565009536286677 | years 7.8
+P/S now 1.50 | 5y med 0.86 | 10y med 0.92 | Z 0.9462428887804453 | years 7.8
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -15353,7 +15351,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     10.83  shares      1,208M  cap $     13.1B  rev $   15.43B  P/S     0.85
   2024-12-31  price     12.45  shares      1,200M  cap $     14.9B  rev $   15.00B  P/S     1.00
   2025-12-31  price     12.45  shares      1,177M  cap $     14.6B  rev $   14.08B  P/S     1.04
-  2026-12-31  price     19.12  shares      1,156M  cap $     22.1B  rev $   14.68B  P/S     1.51
+  2026-12-31  price     19.05  shares      1,156M  cap $     22.0B  rev $   14.68B  P/S     1.50
 
 ==============================================================================
 VICI
@@ -15362,7 +15360,7 @@ VICI
 FLAGGED FOR:
   - the share count moved +67% within six months, ending 2022-09-30, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 6.24 | 5y med 8.83 | 10y med 10.00 | Z -2.0122241369992344 | years 7.9
+P/S now 6.15 | 5y med 8.83 | 10y med 10.00 | Z -2.067502213856697 | years 7.9
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -15474,7 +15472,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     31.88  shares      1,014M  cap $     32.3B  rev $    3.45B  P/S     9.37
   2024-12-31  price     29.21  shares      1,048M  cap $     30.6B  rev $    3.81B  P/S     8.04
   2025-12-31  price     28.12  shares      1,063M  cap $     29.9B  rev $    3.97B  P/S     7.53
-  2026-12-31  price     23.55  shares      1,101M  cap $     25.9B  rev $    4.16B  P/S     6.24
+  2026-12-31  price     23.23  shares      1,101M  cap $     25.6B  rev $    4.16B  P/S     6.15
 
 ==============================================================================
 WRB
@@ -15483,7 +15481,7 @@ WRB
 FLAGGED FOR:
   - the share count moved -34% within six months, ending 2025-03-31, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 1.98 | 5y med 1.85 | 10y med 1.70 | Z 0.9296791852452414 | years 10.0
+P/S now 1.97 | 5y med 1.85 | 10y med 1.70 | Z 0.916722509941118 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -15600,7 +15598,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     47.15  shares        411M  cap $     19.4B  rev $   11.94B  P/S     1.62
   2024-12-31  price     58.52  shares        403M  cap $     23.6B  rev $   13.19B  P/S     1.79
   2025-12-31  price     70.12  shares        400M  cap $     28.0B  rev $   14.65B  P/S     1.91
-  2026-12-31  price     74.79  shares        393M  cap $     29.4B  rev $   14.87B  P/S     1.98
+  2026-12-31  price     74.60  shares        393M  cap $     29.3B  rev $   14.87B  P/S     1.97
 
 ==============================================================================
 WAB
@@ -15609,7 +15607,7 @@ WAB
 FLAGGED FOR:
   - the share count moved +99% within six months, ending 2019-09-30, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 4.00 | 5y med 2.84 | 10y med 2.24 | Z 1.8610820074923091 | years 10.0
+P/S now 3.92 | 5y med 2.85 | 10y med 2.24 | Z 1.7920907958952517 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -15722,7 +15720,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    126.90  shares        180M  cap $     22.8B  rev $    9.46B  P/S     2.41
   2024-12-31  price    189.59  shares        175M  cap $     33.1B  rev $   10.33B  P/S     3.21
   2025-12-31  price    213.45  shares        171M  cap $     36.5B  rev $   10.79B  P/S     3.39
-  2026-12-31  price    287.57  shares        170M  cap $     48.8B  rev $   12.21B  P/S     4.00
+  2026-12-31  price    282.17  shares        170M  cap $     47.9B  rev $   12.21B  P/S     3.92
 
 ==============================================================================
 WAT
@@ -15731,7 +15729,7 @@ WAT
 FLAGGED FOR:
   - the share count is 66% higher than a year ago, on 2026-10-05 -- the multiples before that point are built on a different share base, so the median is not a like-for-like comparison with today
 
-P/S now 8.47 | 5y med 6.89 | 10y med 6.70 | Z 1.494353368297801 | years 10.0
+P/S now 8.42 | 5y med 6.89 | 10y med 6.70 | Z 1.4552391357564631 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -15852,7 +15850,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    329.23  shares         59M  cap $     19.5B  rev $    3.00B  P/S     6.51
   2024-12-31  price    370.98  shares         60M  cap $     22.1B  rev $    2.91B  P/S     7.62
   2025-12-31  price    379.83  shares         60M  cap $     22.7B  rev $    3.11B  P/S     7.31
-  2026-12-31  price    480.07  shares         99M  cap $     47.5B  rev $    5.61B  P/S     8.47
+  2026-12-31  price    477.26  shares         99M  cap $     47.2B  rev $    5.61B  P/S     8.42
 
 ==============================================================================
 WEC
@@ -15861,7 +15859,7 @@ WEC
 FLAGGED FOR:
   - the share count moved +40% within six months, ending 2015-10-07, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 3.71 | 5y med 3.55 | 10y med 3.52 | Z 0.676910589534207 | years 10.0
+P/S now 3.69 | 5y med 3.55 | 10y med 3.52 | Z 0.6437300653937666 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -15978,7 +15976,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     84.17  shares        316M  cap $     26.6B  rev $    9.23B  P/S     2.88
   2024-12-31  price     94.04  shares        316M  cap $     29.8B  rev $    8.53B  P/S     3.49
   2025-12-31  price    105.46  shares        324M  cap $     34.1B  rev $    9.55B  P/S     3.58
-  2026-12-31  price    116.59  shares        329M  cap $     38.3B  rev $   10.32B  P/S     3.71
+  2026-12-31  price    116.00  shares        329M  cap $     38.1B  rev $   10.32B  P/S     3.69
 
 ==============================================================================
 WY
@@ -15987,7 +15985,7 @@ WY
 FLAGGED FOR:
   - the share count moved +45% within six months, ending 2016-09-30, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 1.94 | 5y med 2.65 | 10y med 2.87 | Z -2.2092280921036824 | years 10.0
+P/S now 1.92 | 5y med 2.65 | 10y med 2.87 | Z -2.250516683000829 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -16104,7 +16102,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     34.77  shares        733M  cap $     25.5B  rev $    7.72B  P/S     3.30
   2024-12-31  price     28.15  shares        729M  cap $     20.5B  rev $    7.19B  P/S     2.85
   2025-12-31  price     23.69  shares        724M  cap $     17.1B  rev $    7.07B  P/S     2.42
-  2026-12-31  price     18.78  shares        722M  cap $     13.6B  rev $    7.00B  P/S     1.94
+  2026-12-31  price     18.63  shares        722M  cap $     13.4B  rev $    7.00B  P/S     1.92
 
 ==============================================================================
 WMB
@@ -16114,7 +16112,7 @@ FLAGGED FOR:
   - share count jumps +25% in one day on 2019-04-01 with no split or corporate action to explain it
   - the share count moved +46% within six months, ending 2019-04-01, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 5.88 | 5y med 4.24 | 10y med 3.30 | Z 1.7490644431782998 | years 10.0
+P/S now 5.77 | 5y med 4.24 | 10y med 3.30 | Z 1.682648888490964 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -16234,7 +16232,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price     34.83  shares      1,223M  cap $     42.6B  rev $   13.10B  P/S     3.25
   2024-12-31  price     54.12  shares      1,223M  cap $     66.2B  rev $   12.24B  P/S     5.41
   2025-12-31  price     60.11  shares      1,225M  cap $     73.6B  rev $   14.47B  P/S     5.09
-  2026-12-31  price     74.04  shares      1,226M  cap $     90.8B  rev $   15.43B  P/S     5.88
+  2026-12-31  price     72.65  shares      1,226M  cap $     89.1B  rev $   15.43B  P/S     5.77
 
 ==============================================================================
 WTW
@@ -16243,7 +16241,7 @@ WTW
 FLAGGED FOR:
   - the share count moved -62% within six months, ending 2015-12-31, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 3.34 | 5y med 3.09 | 10y med 2.91 | Z 1.131358316024585 | years 10.0
+P/S now 3.31 | 5y med 3.09 | 10y med 2.91 | Z 1.0634155477777625 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -16362,7 +16360,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    241.20  shares        107M  cap $     25.8B  rev $    9.13B  P/S     2.83
   2024-12-31  price    313.24  shares        102M  cap $     32.0B  rev $    9.61B  P/S     3.32
   2025-12-31  price    328.60  shares         99M  cap $     32.5B  rev $    9.62B  P/S     3.38
-  2026-12-31  price    354.15  shares         95M  cap $     33.6B  rev $   10.08B  P/S     3.34
+  2026-12-31  price    351.32  shares         95M  cap $     33.4B  rev $   10.08B  P/S     3.31
 
 ==============================================================================
 XYL
@@ -16371,7 +16369,7 @@ XYL
 FLAGGED FOR:
   - the share count moved +34% within six months, ending 2023-10-02, which no split explains -- the multiples either side of it are measuring different companies
 
-P/S now 2.52 | 5y med 3.55 | 10y med 3.19 | Z -1.2730784990706012 | years 10.0
+P/S now 2.50 | 5y med 3.54 | 10y med 3.19 | Z -1.3216795554061431 | years 10.0
 cross-check: None (revenue None, mktcap None)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -16491,7 +16489,7 @@ P/S SERIES, YEARLY SAMPLE
   2023-12-31  price    114.36  shares        242M  cap $     27.7B  rev $    6.75B  P/S     4.10
   2024-12-31  price    116.02  shares        244M  cap $     28.3B  rev $    8.42B  P/S     3.35
   2025-12-31  price    136.18  shares        244M  cap $     33.2B  rev $    8.89B  P/S     3.74
-  2026-12-31  price     96.18  shares        238M  cap $     22.9B  rev $    9.06B  P/S     2.52
+  2026-12-31  price     95.29  shares        238M  cap $     22.6B  rev $    9.06B  P/S     2.50
 
 
 ==============================================================================
@@ -16649,9 +16647,9 @@ HLT
 FLAGGED FOR:
   - revenue differs from Yahoo by +145%
 
-P/S now 6.45 | 5y med 5.36 | 10y med 4.70 | Z 0.962240019225784
+P/S now 6.32 | 5y med 5.36 | 10y med 4.70 | Z 0.9109832507284603
   my revenue  $     12.69B   Yahoo $      5.18B
-  my mktcap   $     81.85B   Yahoo $     77.95B
+  my mktcap   $     80.22B   Yahoo $     77.95B
   (structurally clean -- this block exists only because the two sources disagree)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -16678,11 +16676,11 @@ SPG
 ==============================================================================
 
 FLAGGED FOR:
-  - market cap differs from Yahoo by -13%
+  - market cap differs from Yahoo by -14%
 
-P/S now 10.06 | 5y med 8.73 | 10y med 8.87 | Z 0.7619334874413491
+P/S now 9.90 | 5y med 8.73 | 10y med 8.87 | Z 0.7029658275066365
   my revenue  $      7.15B   Yahoo $      7.15B
-  my mktcap   $     71.95B   Yahoo $     82.67B
+  my mktcap   $     70.79B   Yahoo $     82.67B
   (structurally clean -- this block exists only because the two sources disagree)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -16702,9 +16700,9 @@ NDAQ
 FLAGGED FOR:
   - revenue differs from Yahoo by +58%
 
-P/S now 7.17 | 5y med 5.69 | 10y med 4.51 | Z 1.8513370506433975
+P/S now 7.11 | 5y med 5.69 | 10y med 4.51 | Z 1.811766820292723
   my revenue  $      9.15B   Yahoo $      5.78B
-  my mktcap   $     65.62B   Yahoo $     63.59B
+  my mktcap   $     65.04B   Yahoo $     63.59B
   (structurally clean -- this block exists only because the two sources disagree)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -16731,11 +16729,11 @@ IBKR
 ==============================================================================
 
 FLAGGED FOR:
-  - market cap differs from Yahoo by -72%
+  - market cap differs from Yahoo by -73%
 
-P/S now 5.11 | 5y med 3.01 | 10y med 2.54 | Z 1.7234543335955663
+P/S now 4.94 | 5y med 3.02 | 10y med 2.54 | Z 1.6292566638134158
   my revenue  $      7.12B   Yahoo $      7.06B
-  my mktcap   $     36.40B   Yahoo $    132.17B
+  my mktcap   $     35.21B   Yahoo $    132.17B
   (structurally clean -- this block exists only because the two sources disagree)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -16758,11 +16756,11 @@ KMB
 ==============================================================================
 
 FLAGGED FOR:
-  - market cap differs from Yahoo by -45%
+  - market cap differs from Yahoo by -46%
 
-P/S now 2.01 | 5y med 2.26 | 10y med 2.36 | Z -1.4150826167280082
+P/S now 2.00 | 5y med 2.26 | 10y med 2.36 | Z -1.4656354222022856
   my revenue  $     16.57B   Yahoo $     16.57B
-  my mktcap   $     33.29B   Yahoo $     60.86B
+  my mktcap   $     33.10B   Yahoo $     60.86B
   (structurally clean -- this block exists only because the two sources disagree)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -16785,11 +16783,11 @@ FOXA
 ==============================================================================
 
 FLAGGED FOR:
-  - market cap differs from Yahoo by -24%
+  - market cap differs from Yahoo by -25%
 
-P/S now 1.77 | 5y med 1.45 | 10y med 1.52 | Z 0.9632470068343967
+P/S now 1.75 | 5y med 1.45 | 10y med 1.52 | Z 0.9176455110694394
   my revenue  $     17.96B   Yahoo $     17.96B
-  my mktcap   $     31.75B   Yahoo $     41.77B
+  my mktcap   $     31.48B   Yahoo $     41.77B
   (structurally clean -- this block exists only because the two sources disagree)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -16810,9 +16808,9 @@ VMRK
 FLAGGED FOR:
   - market cap differs from Yahoo by -50%
 
-P/S now 8.24 | 5y med 8.50 | 10y med 9.53 | Z -0.8587031677774397
+P/S now 8.12 | 5y med 8.50 | 10y med 9.53 | Z -0.9353131681668099
   my revenue  $      3.13B   Yahoo $      3.50B
-  my mktcap   $     25.77B   Yahoo $     51.20B
+  my mktcap   $     25.41B   Yahoo $     51.20B
   (structurally clean -- this block exists only because the two sources disagree)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -16843,11 +16841,11 @@ SMCI
 ==============================================================================
 
 FLAGGED FOR:
-  - market cap differs from Yahoo by +16%
+  - market cap differs from Yahoo by +14%
 
-P/S now 0.36 | 5y med 0.97 | 10y med 0.62 | Z -1.1419009442930226
+P/S now 0.36 | 5y med 0.97 | 10y med 0.62 | Z -1.163803579519941
   my revenue  $     53.99B   Yahoo $     53.99B
-  my mktcap   $     19.54B   Yahoo $     16.91B
+  my mktcap   $     19.22B   Yahoo $     16.91B
   (structurally clean -- this block exists only because the two sources disagree)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -16872,11 +16870,11 @@ SWKS
 ==============================================================================
 
 FLAGGED FOR:
-  - market cap differs from Yahoo by -35%
+  - market cap differs from Yahoo by -36%
 
-P/S now 2.96 | 5y med 3.15 | 10y med 3.80 | Z -0.9162509875850742
+P/S now 2.92 | 5y med 3.15 | 10y med 3.79 | Z -0.9551697026424257
   my revenue  $      3.96B   Yahoo $      3.96B
-  my mktcap   $     11.71B   Yahoo $     17.97B
+  my mktcap   $     11.55B   Yahoo $     17.97B
   (structurally clean -- this block exists only because the two sources disagree)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -16902,9 +16900,9 @@ APTV
 FLAGGED FOR:
   - revenue differs from Yahoo by -19%
 
-P/S now 0.46 | 5y med 1.08 | 10y med 1.46 | Z -2.5614124283227024
+P/S now 0.46 | 5y med 1.08 | 10y med 1.46 | Z -2.5653720411502445
   my revenue  $     16.71B   Yahoo $     20.59B
-  my mktcap   $      7.71B   Yahoo $      7.40B
+  my mktcap   $      7.69B   Yahoo $      7.40B
   (structurally clean -- this block exists only because the two sources disagree)
 
 REVENUE-LIKE CONCEPTS, ANNUAL VALUE BY FISCAL YEAR ($bn)
@@ -16929,29 +16927,27 @@ CROSS-CHECK AGAINST YAHOO — every row that disagrees
 ==============================================================================
 
 tkr    sector                     my revenue   my mktcap  rev diff  cap diff
-C      Financials                      85.2B      207.3B       +2%      +14%
-MRNA   Health Care                      1.9B      111.7B      -23%       +8%
-MAR    Consumer Discretionary          27.4B      107.9B     +262%       +5%
-COF    Financials                      63.0B      103.1B      +29%       +3%
-ICE    Financials                      14.0B      102.4B      +29%       +2%
-WMB    Energy                          15.4B       90.8B      +22%       -0%
-BX     Financials                      16.1B       90.7B       +4%      -34%
-HLT    Consumer Discretionary          12.7B       81.8B     +145%       +5%
-SPG    Real Estate                      7.2B       72.0B       -0%      -13%
-BE     Industrials                      3.8B       68.2B       -0%      +12%
-NDAQ   Financials                       9.1B       65.6B      +58%       +3%
-LITE   Information Technology           3.7B       63.1B       +0%      +15%
-CVNA   Consumer Discretionary          27.5B       57.7B       -0%      -32%
-LYV    Communication Services          27.9B       49.5B       +0%      +13%
-IBKR   Financials                       7.1B       36.4B       +1%      -72%
-ECHO   Communication Services          12.2B       35.0B       +0%      +22%
-KMB    Consumer Staples                16.6B       33.3B       +0%      -45%
-FOXA   Communication Services          18.0B       31.7B       -0%      -24%
+C      Financials                      85.2B      205.5B       +2%      +13%
+MRNA   Health Care                      1.9B      109.7B      -23%       +6%
+MAR    Consumer Discretionary          27.4B      105.6B     +262%       +3%
+COF    Financials                      63.0B      102.8B      +29%       +3%
+ICE    Financials                      14.0B      101.7B      +29%       +1%
+BX     Financials                      16.1B       89.1B       +4%      -35%
+WMB    Energy                          15.4B       89.1B      +22%       -2%
+HLT    Consumer Discretionary          12.7B       80.2B     +145%       +3%
+SPG    Real Estate                      7.2B       70.8B       -0%      -14%
+NDAQ   Financials                       9.1B       65.0B      +58%       +2%
+LITE   Information Technology           3.7B       61.6B       +0%      +12%
+CVNA   Consumer Discretionary          27.5B       57.3B       -0%      -33%
+IBKR   Financials                       7.1B       35.2B       +1%      -73%
+ECHO   Communication Services          12.2B       34.8B       +0%      +21%
+KMB    Consumer Staples                16.6B       33.1B       +0%      -46%
+FOXA   Communication Services          18.0B       31.5B       -0%      -25%
 HBAN   Financials                       1.9B       27.1B      -81%       +2%
-VMRK   Real Estate                      3.1B       25.8B      -11%      -50%
-CHTR   Communication Services          55.6B       24.6B       +0%      -23%
-SMCI   Information Technology          54.0B       19.5B       +0%      +16%
-GDDY   Information Technology           5.2B       13.8B       +0%      +14%
-SWKS   Information Technology           4.0B       11.7B       -0%      -35%
-ALB    Materials                        6.2B       10.9B       +0%      +13%
+VMRK   Real Estate                      3.1B       25.4B      -11%      -50%
+CHTR   Communication Services          55.6B       24.4B       +0%      -23%
+SMCI   Information Technology          54.0B       19.2B       +0%      +14%
+GDDY   Information Technology           5.2B       13.9B       +0%      +15%
+SWKS   Information Technology           4.0B       11.6B       -0%      -36%
+ALB    Materials                        6.2B       11.1B       +0%      +16%
 APTV   Consumer Discretionary          16.7B        7.7B      -19%       +4%
